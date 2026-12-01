@@ -838,5 +838,10 @@
     "latitude": 54.5161342,
     "longitude": -5.957242,
     "label": "Drumbo"
+  },
+  "Dungiven": {
+    "latitude": 54.9266409,
+    "longitude": -6.9236545,
+    "label": "Dungiven"
   }
 }

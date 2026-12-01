@@ -1,25 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-11-30T13:54:01+00:00",
+  "fetchedAt": "2026-12-01T21:23:58+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96780",
-      "title": "RED SAILS FESTIVAL PORTSTEWART",
-      "date": "2026-12-01",
-      "startTime": "18:30",
-      "endTime": "19:15",
-      "location": "Portstewart",
-      "route": "Atlantic Circle,Promenade,Crescent,Promenade,Traffic Lights on the Promenade",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96780",
-      "coordinates": {
-        "latitude": 55.1829096,
-        "longitude": -6.7187008,
-        "label": "Portstewart"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96740",
       "title": "Bessbrook Development Company Ltd",
@@ -480,20 +463,37 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96806",
-      "title": "Apprentice boys of dromara",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96834",
+      "title": "Dromore Education & Community Partnership",
       "date": "2026-12-05",
-      "startTime": "08:00",
-      "endTime": "08:30",
-      "location": "Dromara",
-      "route": "Dundrum Road,Rathfriland Road,Upper Square,Hillsborough Road to School",
+      "startTime": "16:50",
+      "endTime": "18:00",
+      "location": "Dromore",
+      "route": "Dromore Sports Complex - Omagh Road,Turn left at the bottom gate towards O'Neill Terrace,Roundabout,Past McGartland Terrace (towards the Spar),Town Clock",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96806",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96834",
       "coordinates": {
-        "latitude": 54.379847,
-        "longitude": -6.0179819,
-        "label": "Dromara"
+        "latitude": 54.5128552,
+        "longitude": -7.4576175,
+        "label": "Dromore"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96891",
+      "title": "ABOD Donemana Murray Club",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "location": "Donemana",
+      "route": "Stonybrook,Lisnarrow Road,Longland Road,Allen park,Longland Road,Lisnarrow Road,Berry Hill Road,Church View,Berryhill Road,Duncastle Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96891",
+      "coordinates": {
+        "latitude": 54.8738902,
+        "longitude": -7.3126042,
+        "label": "Donemana"
       }
     },
     {
@@ -599,23 +599,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96834",
-      "title": "Dromore Education & Community Partnership",
-      "date": "2026-12-05",
-      "startTime": "16:50",
-      "endTime": "18:00",
-      "location": "Dromore",
-      "route": "Dromore Sports Complex - Omagh Road,Turn left at the bottom gate towards O'Neill Terrace,Roundabout,Past McGartland Terrace (towards the Spar),Town Clock",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96834",
-      "coordinates": {
-        "latitude": 54.5128552,
-        "longitude": -7.4576175,
-        "label": "Dromore"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96749",
       "title": "Augher Development Association",
       "date": "2026-12-05",
@@ -630,6 +613,40 @@
         "latitude": 54.4283084,
         "longitude": -7.1320426,
         "label": "Augher"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96806",
+      "title": "Apprentice boys of dromara",
+      "date": "2026-12-05",
+      "startTime": "08:00",
+      "endTime": "08:30",
+      "location": "Dromara",
+      "route": "Dundrum Road,Rathfriland Road,Upper Square,Hillsborough Road to School",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96806",
+      "coordinates": {
+        "latitude": 54.379847,
+        "longitude": -6.0179819,
+        "label": "Dromara"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96815",
+      "title": "Blackwatertown Community Development Association",
+      "date": "2026-12-05",
+      "startTime": "14:30",
+      "endTime": "18:00",
+      "location": "Blackwatertown",
+      "route": "Avonmore",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96815",
+      "coordinates": {
+        "latitude": 54.4130569,
+        "longitude": -6.7027065,
+        "label": "Blackwatertown"
       }
     },
     {
@@ -664,6 +681,23 @@
         "latitude": 54.8738902,
         "longitude": -7.3126042,
         "label": "Donemana"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96862",
+      "title": "Cullybackey College PTA",
+      "date": "2026-12-05",
+      "startTime": "19:30",
+      "endTime": "19:30",
+      "location": "Cullybackey",
+      "route": "Pottinger Street,Ballymena Road,Dreen Road,Ballyconnelly Road,Hilstown Road,Ballynafie Road,Largy Road,Aughahoy Road,Aughahoy Road,Ballynafie Road,Galgorm Road,Fenaghy Road,Ballymena Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96862",
+      "coordinates": {
+        "latitude": 54.8889956,
+        "longitude": -6.356308,
+        "label": "Cullybackey"
       }
     },
     {
@@ -735,20 +769,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96815",
-      "title": "Blackwatertown Community Development Association",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96781",
+      "title": "Noah's story",
       "date": "2026-12-05",
-      "startTime": "14:30",
-      "endTime": "18:00",
-      "location": "Blackwatertown",
-      "route": "Avonmore",
+      "startTime": "19:00",
+      "endTime": "21:30",
+      "location": "Ballymoney",
+      "route": "Bravallen Road,Burnquarter Road,Garryduff Road,Tullaghans Road,Finvoy Road,Bann road,Milltown Road,Gate End,Castle Street,Meetinghouse Street,Rodeing Foot,Ballymena Road,Garryduff Road,Burnquarter Road,Bravallen Road",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96815",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96781",
       "coordinates": {
-        "latitude": 54.4130569,
-        "longitude": -6.7027065,
-        "label": "Blackwatertown"
+        "latitude": 55.0702727,
+        "longitude": -6.5172758,
+        "label": "Ballymoney"
       }
     },
     {
@@ -800,40 +834,6 @@
         "latitude": 54.2949257,
         "longitude": -7.4645016,
         "label": "Maguiresbridge"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96862",
-      "title": "Cullybackey College PTA",
-      "date": "2026-12-05",
-      "startTime": "19:30",
-      "endTime": "19:30",
-      "location": "Cullybackey",
-      "route": "Pottinger Street,Ballymena Road,Dreen Road,Ballyconnelly Road,Hilstown Road,Ballynafie Road,Largy Road,Aughahoy Road,Aughahoy Road,Ballynafie Road,Galgorm Road,Fenaghy Road,Ballymena Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96862",
-      "coordinates": {
-        "latitude": 54.8889956,
-        "longitude": -6.356308,
-        "label": "Cullybackey"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96781",
-      "title": "Noah's story",
-      "date": "2026-12-05",
-      "startTime": "19:00",
-      "endTime": "21:30",
-      "location": "Ballymoney",
-      "route": "Bravallen Road,Burnquarter Road,Garryduff Road,Tullaghans Road,Finvoy Road,Bann road,Milltown Road,Gate End,Castle Street,Meetinghouse Street,Rodeing Foot,Ballymena Road,Garryduff Road,Burnquarter Road,Bravallen Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96781",
-      "coordinates": {
-        "latitude": 55.0702727,
-        "longitude": -6.5172758,
-        "label": "Ballymoney"
       }
     },
     {
@@ -956,6 +956,57 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96829",
+      "title": "Annaclone and Magherally Young Farmers Club",
+      "date": "2026-12-11",
+      "startTime": "19:30",
+      "endTime": "22:00",
+      "location": "Banbridge",
+      "route": "Arderys Lane,A26 Newry Road,Tullyear Avenue,Old Newry Road,Scarva Street,B3 Main street Loughbrickland,Grovehill Road,Ballynanny Road,Dooghary Road,Ballydown Road,A50 Castlewellen Road,Bridge Street,Newry Street,Newry Road,Arderys Lane",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96829",
+      "coordinates": {
+        "latitude": 54.3514168,
+        "longitude": -6.2714623,
+        "label": "Banbridge"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96827",
+      "title": "North West Fermanagh Vintage Club",
+      "date": "2026-12-11",
+      "startTime": "19:00",
+      "endTime": "21:30",
+      "location": "Irvinestown",
+      "route": "Link Road Irvinestown,Pound Street,Main Street,Pound Street,Bridge Street,Kesh Road,Hudson Hights,Reihill Park,Church Street,Castle Street,Church Street,Lisnarick Road,A47 / B82,Castle Archdale Service Station,A47 /B82,Lisnarick",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96827",
+      "coordinates": {
+        "latitude": 54.4720106,
+        "longitude": -7.6334809,
+        "label": "Irvinestown"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96785",
+      "title": "Donaghadee Young Farmers Club",
+      "date": "2026-12-11",
+      "startTime": "19:30",
+      "endTime": "19:30",
+      "location": "Donaghadee",
+      "route": "Marina Carpark in Donaghadee,Parade (1),New Street (1),High Street (2),Bridge Street (2),Shore Street (2),Warren Road,Donaghadee  Road,Groomsport (4),Main Street Groomsport,Bangor Road,Third exit onto Groomsport Road (4/5),Donaghadee Road (3),Second exit onto the High Bangor road (4/5),Ballycrochan Road (2),Second exit at the round about continue onto the Ballycrochan Road (2),Cotton Road (3),Newtownards Road,Moat street (4),Bridge Street (1),Parade (1),Carpark",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96785",
+      "coordinates": {
+        "latitude": 54.6425446,
+        "longitude": -5.5375794,
+        "label": "Donaghadee"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96848",
       "title": "Friends of bready jubilee PTA",
       "date": "2026-12-11",
@@ -990,54 +1041,122 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96785",
-      "title": "Donaghadee Young Farmers Club",
-      "date": "2026-12-11",
-      "startTime": "19:30",
-      "endTime": "19:30",
-      "location": "Donaghadee",
-      "route": "Marina Carpark in Donaghadee,Parade (1),New Street (1),High Street (2),Bridge Street (2),Shore Street (2),Warren Road,Donaghadee  Road,Groomsport (4),Main Street Groomsport,Bangor Road,Third exit onto Groomsport Road (4/5),Donaghadee Road (3),Second exit onto the High Bangor road (4/5),Ballycrochan Road (2),Second exit at the round about continue onto the Ballycrochan Road (2),Cotton Road (3),Newtownards Road,Moat street (4),Bridge Street (1),Parade (1),Carpark",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96785",
-      "coordinates": {
-        "latitude": 54.6425446,
-        "longitude": -5.5375794,
-        "label": "Donaghadee"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96829",
-      "title": "Annaclone and Magherally Young Farmers Club",
-      "date": "2026-12-11",
-      "startTime": "19:30",
-      "endTime": "22:00",
-      "location": "Banbridge",
-      "route": "Arderys Lane,A26 Newry Road,Tullyear Avenue,Old Newry Road,Scarva Street,B3 Main street Loughbrickland,Grovehill Road,Ballynanny Road,Dooghary Road,Ballydown Road,A50 Castlewellen Road,Bridge Street,Newry Street,Newry Road,Arderys Lane",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96829",
-      "coordinates": {
-        "latitude": 54.3514168,
-        "longitude": -6.2714623,
-        "label": "Banbridge"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96827",
-      "title": "North West Fermanagh Vintage Club",
-      "date": "2026-12-11",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96713",
+      "title": "Kirkinriola Primary School PTA",
+      "date": "2026-12-12",
       "startTime": "19:00",
-      "endTime": "21:30",
-      "location": "Irvinestown",
-      "route": "Link Road Irvinestown,Pound Street,Main Street,Pound Street,Bridge Street,Kesh Road,Hudson Hights,Reihill Park,Church Street,Castle Street,Church Street,Lisnarick Road,A47 / B82,Castle Archdale Service Station,A47 /B82,Lisnarick",
+      "endTime": "21:00",
+      "location": "Ballymena",
+      "route": "Woodside Road,Raceview Road,Broughshane Road,Frys Road,Cushendall Road,Bally Road,Clougher Road,Cushendall Road,Pillar Brae Road,Quarrytown Road,Knockan Road,Raceview Road,Woodside Road",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96827",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96713",
       "coordinates": {
-        "latitude": 54.4720106,
-        "longitude": -7.6334809,
-        "label": "Irvinestown"
+        "latitude": 54.8662966,
+        "longitude": -6.2760159,
+        "label": "Ballymena"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96795",
+      "title": "Newbuildings Cricket Club",
+      "date": "2026-12-12",
+      "startTime": "16:30",
+      "endTime": "17:30",
+      "location": "Newbuildings",
+      "route": "Newbuildings Cricket Club,Duncastle Road,Gortin Manor,Duncastle Road,Victoria Road,Woodside Road,Foyle Crescent,Duncastle Road,Primity Crescent,Newbuildings Cricket Club",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96795",
+      "coordinates": {
+        "latitude": 54.959093,
+        "longitude": -7.3587103,
+        "label": "Newbuildings"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96842",
+      "title": "Rosary Crusade",
+      "date": "2026-12-12",
+      "startTime": "16:30",
+      "endTime": "17:30",
+      "location": "Belfast",
+      "route": "St Malachy's Church - Alfred Street,Clarence Street,Clarence Street West,Bains Place,Amelia Street,Great Victoria Street,Howard Street,Donegall Square South,Donegall Square East,Donegall Square North,Donegall Place,Castle Street,Chapel Lane",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96842",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96819",
+      "title": "Altedesert Parish church",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "location": "Pomeroy",
+      "route": "Altedesert Church Hall / RMS Yard - Main Street Pomeroy,North Street,Loughbracken Road,Gortsraheen Road,Edendoit Road,Seessiagh Scott Road,Drumballyhugh Road,Gortavale Road,Thornhill Road,Tanderagee Road,Altedesert Church Hall - Main Street Pomeroy",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96819",
+      "coordinates": {
+        "latitude": 54.5940505,
+        "longitude": -6.9259547,
+        "label": "Pomeroy"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96808",
+      "title": "Saintfield District No. 5",
+      "date": "2026-12-12",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": "Ballygowan",
+      "route": "Comber Road Ballygowan,The Brae Ballygowan,Victoria Square Ballygowan,Saintfield Road Ballygowan,Ballygowan Road Saintfield,Belfast Road Saintfield,Crossgar Road Saintfield,Old Grand Jury Road Saintfield,Downpatrick Street Saintfield,Main Street Saintfield,Belfast Road Saintfield,Monlough Road Saintfield,Ballyknockan Road,Ravara Road,Saintfield Road Ballygowan,Victoria Square Ballygowan,Comber Road Ballygowan,Church Halls Ballygowan",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96808",
+      "coordinates": {
+        "latitude": 54.5018813,
+        "longitude": -5.7918013,
+        "label": "Ballygowan"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96861",
+      "title": "Apprentice boys of Derry (larne Walker club)",
+      "date": "2026-12-12",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "location": "Larne",
+      "route": "Greenland Drive,Upper Waterloo Road,Recreation Road,Slemish Drive,Ferris Avenue,Greenland Drive",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96861",
+      "coordinates": {
+        "latitude": 54.8508458,
+        "longitude": -5.8183116,
+        "label": "Larne"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96839",
+      "title": "Fermanagh Vintage Tractor Club",
+      "date": "2026-12-12",
+      "startTime": "10:30",
+      "endTime": "13:00",
+      "location": "Ballinamallard",
+      "route": "Centra Car Park Ballinamallard,B46 Main Street Ballinamallard,Station Brae,Drumsloe Road,Coa Chapel Road,Coa Road,Loane Drive,Old Tempo Road,Oakfield Crescent,Meadowview Care Home,Old Tempo Road,Loane Drive,Coa Road,Cherrymount Link Road,A32,Mill Street,Millcroft Nursing Home",
+      "returnRoute": "Mill Street,A32 Irvinestown Road,Cherrymount Link Road,Coa Road,Currin Road,Summer Hill Road,Station Brae,Main Street Ballinamallard",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96839",
+      "coordinates": {
+        "latitude": 54.4228702,
+        "longitude": -7.5950403,
+        "label": "Ballinamallard"
       }
     },
     {
@@ -1109,23 +1228,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96746",
-      "title": "Apprentice Boys of Derry (Newtownards Branch Club)",
-      "date": "2026-12-12",
-      "startTime": "19:30",
-      "endTime": "19:45",
-      "location": "Newtownards",
-      "route": "Mary Street,Mark Street,Marquess Street,Talbot Street,Upper North Street,North Street,Frances Street,Castle Place,High Street,Conway Square",
-      "returnRoute": "Conway Square,High Street,Mill Street,Gibsons Lane,Regent Street,Frances Street,North Street,Upper North Street,Talbot Street,Marquess Street,Mark Street,Mary Street",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96746",
-      "coordinates": {
-        "latitude": 54.5933779,
-        "longitude": -5.6960935,
-        "label": "Newtownards"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96764",
       "title": "Donaghadee Community Development Association",
       "date": "2026-12-12",
@@ -1143,190 +1245,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96713",
-      "title": "Kirkinriola Primary School PTA",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96746",
+      "title": "Apprentice Boys of Derry (Newtownards Branch Club)",
       "date": "2026-12-12",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": "Ballymena",
-      "route": "Woodside Road,Raceview Road,Broughshane Road,Frys Road,Cushendall Road,Bally Road,Clougher Road,Cushendall Road,Pillar Brae Road,Quarrytown Road,Knockan Road,Raceview Road,Woodside Road",
-      "returnRoute": "",
+      "startTime": "19:30",
+      "endTime": "19:45",
+      "location": "Newtownards",
+      "route": "Mary Street,Mark Street,Marquess Street,Talbot Street,Upper North Street,North Street,Frances Street,Castle Place,High Street,Conway Square",
+      "returnRoute": "Conway Square,High Street,Mill Street,Gibsons Lane,Regent Street,Frances Street,North Street,Upper North Street,Talbot Street,Marquess Street,Mark Street,Mary Street",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96713",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96746",
       "coordinates": {
-        "latitude": 54.8662966,
-        "longitude": -6.2760159,
-        "label": "Ballymena"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96795",
-      "title": "Newbuildings Cricket Club",
-      "date": "2026-12-12",
-      "startTime": "16:30",
-      "endTime": "17:30",
-      "location": "Newbuildings",
-      "route": "Newbuildings Cricket Club,Duncastle Road,Gortin Manor,Duncastle Road,Victoria Road,Woodside Road,Foyle Crescent,Duncastle Road,Primity Crescent,Newbuildings Cricket Club",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96795",
-      "coordinates": {
-        "latitude": 54.959093,
-        "longitude": -7.3587103,
-        "label": "Newbuildings"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96819",
-      "title": "Altedesert Parish church",
-      "date": "2026-12-12",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "location": "Pomeroy",
-      "route": "Altedesert Church Hall / RMS Yard - Main Street Pomeroy,North Street,Loughbracken Road,Gortsraheen Road,Edendoit Road,Seessiagh Scott Road,Drumballyhugh Road,Gortavale Road,Thornhill Road,Tanderagee Road,Altedesert Church Hall - Main Street Pomeroy",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96819",
-      "coordinates": {
-        "latitude": 54.5940505,
-        "longitude": -6.9259547,
-        "label": "Pomeroy"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96808",
-      "title": "Saintfield District No. 5",
-      "date": "2026-12-12",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": "Ballygowan",
-      "route": "Comber Road Ballygowan,The Brae Ballygowan,Victoria Square Ballygowan,Saintfield Road Ballygowan,Ballygowan Road Saintfield,Belfast Road Saintfield,Crossgar Road Saintfield,Old Grand Jury Road Saintfield,Downpatrick Street Saintfield,Main Street Saintfield,Belfast Road Saintfield,Monlough Road Saintfield,Ballyknockan Road,Ravara Road,Saintfield Road Ballygowan,Victoria Square Ballygowan,Comber Road Ballygowan,Church Halls Ballygowan",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96808",
-      "coordinates": {
-        "latitude": 54.5018813,
-        "longitude": -5.7918013,
-        "label": "Ballygowan"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96861",
-      "title": "Apprentice boys of Derry (larne Walker club)",
-      "date": "2026-12-12",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "location": "Larne",
-      "route": "Greenland Drive,Upper Waterloo Road,Recreation Road,Slemish Drive,Ferris Avenue,Greenland Drive",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96861",
-      "coordinates": {
-        "latitude": 54.8508458,
-        "longitude": -5.8183116,
-        "label": "Larne"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96842",
-      "title": "Rosary Crusade",
-      "date": "2026-12-12",
-      "startTime": "16:30",
-      "endTime": "17:30",
-      "location": "Belfast",
-      "route": "St Malachy's Church - Alfred Street,Clarence Street,Clarence Street West,Bains Place,Amelia Street,Great Victoria Street,Howard Street,Donegall Square South,Donegall Square East,Donegall Square North,Donegall Place,Castle Street,Chapel Lane",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96842",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96839",
-      "title": "Fermanagh Vintage Tractor Club",
-      "date": "2026-12-12",
-      "startTime": "10:30",
-      "endTime": "13:00",
-      "location": "Ballinamallard",
-      "route": "Centra Car Park Ballinamallard,B46 Main Street Ballinamallard,Station Brae,Drumsloe Road,Coa Chapel Road,Coa Road,Loane Drive,Old Tempo Road,Oakfield Crescent,Meadowview Care Home,Old Tempo Road,Loane Drive,Coa Road,Cherrymount Link Road,A32,Mill Street,Millcroft Nursing Home",
-      "returnRoute": "Mill Street,A32 Irvinestown Road,Cherrymount Link Road,Coa Road,Currin Road,Summer Hill Road,Station Brae,Main Street Ballinamallard",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96839",
-      "coordinates": {
-        "latitude": 54.4228702,
-        "longitude": -7.5950403,
-        "label": "Ballinamallard"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96813",
-      "title": "Tullylagan Pony Club",
-      "date": "2026-12-13",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "location": "Moneymore",
-      "route": "GAA Pitch,Springhill Road/Conyngham Street,Hammond Street,Bridger Street,Cookstown Road,Ministers Walk,Turnaface Road,Langford Street,Moneymore Main Street,Conyngham Street,Springhill Road,Springhill House,GAA Ground",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96813",
-      "coordinates": {
-        "latitude": 54.6915514,
-        "longitude": -6.6703019,
-        "label": "Moneymore"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96866",
-      "title": "Sion Mills Cricket Club",
-      "date": "2026-12-13",
-      "startTime": "18:00",
-      "endTime": "20:30",
-      "location": "Sion Mills",
-      "route": "Main Street,Albert Place vgia back lane from Main Street,Westview Terrace,New Street,Top of New Street,Westview Terrace,Westway,Seein Road,Seein Park,Seein road,Parkside Gardens,Seein Road (to rear lane of Linen Green for a short stop),Down Seein Road,Westway,Westview Terrace,Park Terrace,Main Street,Sycamore Avenue,Church Square,Back up Church Square to Sycamore Avenue,Larch Drive,Sycamore Avenue,Meadow Crescent,Sycamore Avenue,Marshall's Row,Churchside Court,Marshall's Row,Ballyfatten Park,Marshal's Row,Meadow Crescent,Primrose Park,Lismore Park,Ballyfatten Close,Lismore Grove,Lismore Park,Primrose Park,Meadow Crescent,Sycamore Avenue,Main Street,Sion Mills Community Assocation Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96866",
-      "coordinates": {
-        "latitude": 54.7878773,
-        "longitude": -7.4728557,
-        "label": "Sion Mills"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96694",
-      "title": "Magical Christmas tractor run",
-      "date": "2026-12-13",
-      "startTime": "17:30",
-      "endTime": "21:00",
-      "location": "Coagh",
-      "route": "Ballinderry B160,Ballyronan B160,Fair Hill,King Street,Church Street,Broad Street,Moneymore Road,A29,Old town Street,James’s Street,Chapel Street,Fountain Road,Coagh Road,Littlebridge Road,Ballinderry",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96694",
-      "coordinates": {
-        "latitude": 54.6478693,
-        "longitude": -6.6184389,
-        "label": "Coagh"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96849",
-      "title": "Annadale and Haywood Residents Association",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "location": "Belfast",
-      "route": "Candahar Street,Delhi Parade",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96849",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
+        "latitude": 54.5933779,
+        "longitude": -5.6960935,
+        "label": "Newtownards"
       }
     },
     {
@@ -1364,6 +1296,74 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96813",
+      "title": "Tullylagan Pony Club",
+      "date": "2026-12-13",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "location": "Moneymore",
+      "route": "GAA Pitch,Springhill Road/Conyngham Street,Hammond Street,Bridger Street,Cookstown Road,Ministers Walk,Turnaface Road,Langford Street,Moneymore Main Street,Conyngham Street,Springhill Road,Springhill House,GAA Ground",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96813",
+      "coordinates": {
+        "latitude": 54.6915514,
+        "longitude": -6.6703019,
+        "label": "Moneymore"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96694",
+      "title": "Magical Christmas tractor run",
+      "date": "2026-12-13",
+      "startTime": "17:30",
+      "endTime": "21:00",
+      "location": "Coagh",
+      "route": "Ballinderry B160,Ballyronan B160,Fair Hill,King Street,Church Street,Broad Street,Moneymore Road,A29,Old town Street,James’s Street,Chapel Street,Fountain Road,Coagh Road,Littlebridge Road,Ballinderry",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96694",
+      "coordinates": {
+        "latitude": 54.6478693,
+        "longitude": -6.6184389,
+        "label": "Coagh"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96849",
+      "title": "Annadale and Haywood Residents Association",
+      "date": "2026-12-13",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "location": "Belfast",
+      "route": "Candahar Street,Delhi Parade",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96849",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96866",
+      "title": "Sion Mills Cricket Club",
+      "date": "2026-12-13",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "location": "Sion Mills",
+      "route": "Main Street,Albert Place vgia back lane from Main Street,Westview Terrace,New Street,Top of New Street,Westview Terrace,Westway,Seein Road,Seein Park,Seein road,Parkside Gardens,Seein Road (to rear lane of Linen Green for a short stop),Down Seein Road,Westway,Westview Terrace,Park Terrace,Main Street,Sycamore Avenue,Church Square,Back up Church Square to Sycamore Avenue,Larch Drive,Sycamore Avenue,Meadow Crescent,Sycamore Avenue,Marshall's Row,Churchside Court,Marshall's Row,Ballyfatten Park,Marshal's Row,Meadow Crescent,Primrose Park,Lismore Park,Ballyfatten Close,Lismore Grove,Lismore Park,Primrose Park,Meadow Crescent,Sycamore Avenue,Main Street,Sion Mills Community Assocation Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96866",
+      "coordinates": {
+        "latitude": 54.7878773,
+        "longitude": -7.4728557,
+        "label": "Sion Mills"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96803",
       "title": "Skeoge Community Association",
       "date": "2026-12-14",
@@ -1374,6 +1374,23 @@
       "returnRoute": "",
       "contentious": false,
       "link": "https://www.paradescommission.org/viewparade.aspx?id=96803",
+      "coordinates": {
+        "latitude": 54.9978678,
+        "longitude": -7.3213056,
+        "label": "Derry/Londonderry"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96894",
+      "title": "River Radio",
+      "date": "2026-12-15",
+      "startTime": "10:00",
+      "endTime": "11:15",
+      "location": "Derry",
+      "route": "Guildhall Square,Shipquay Street,Bank Place,The Walls (Anti-clockwise),Bank Place,Shipquay Street,Guildhall Square",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96894",
       "coordinates": {
         "latitude": 54.9978678,
         "longitude": -7.3213056,
@@ -1653,23 +1670,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "title": "Cranagh Hall Committee",
-      "date": "2026-12-27",
-      "startTime": "12:30",
-      "endTime": "13:00",
-      "location": "Cranagh",
-      "route": "Cranagh Hall,Glenelly Road",
-      "returnRoute": "Glenelly Road,Cranagh Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "coordinates": {
-        "latitude": 55.2173922,
-        "longitude": -6.1463841,
-        "label": "Lough na Cranagh"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96873",
       "title": "Janet Leighton on behalf of Leukaemia Research NI",
       "date": "2026-12-27",
@@ -1704,20 +1704,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "title": "Mourne Vintage Club",
-      "date": "2026-12-28",
-      "startTime": "11:00",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "title": "Cranagh Hall Committee",
+      "date": "2026-12-27",
+      "startTime": "12:30",
       "endTime": "13:00",
-      "location": "Annalong",
-      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
-      "returnRoute": "",
+      "location": "Cranagh",
+      "route": "Cranagh Hall,Glenelly Road",
+      "returnRoute": "Glenelly Road,Cranagh Hall",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
       "coordinates": {
-        "latitude": 54.1075749,
-        "longitude": -5.8972213,
-        "label": "Annalong"
+        "latitude": 55.2173922,
+        "longitude": -6.1463841,
+        "label": "Lough na Cranagh"
       }
     },
     {
@@ -1735,6 +1735,23 @@
         "latitude": 55.2045078,
         "longitude": -6.6528595,
         "label": "Portrush"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "title": "Mourne Vintage Club",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Annalong",
+      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "coordinates": {
+        "latitude": 54.1075749,
+        "longitude": -5.8972213,
+        "label": "Annalong"
       }
     },
     {
@@ -1820,6 +1837,23 @@
         "latitude": 54.3710151,
         "longitude": -6.5487914,
         "label": "Richhill"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96895",
+      "title": "Dungiven Presbyterian",
+      "date": "2027-01-01",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "location": "Dungiven",
+      "route": "Church Station Hall Dungiven,Main Street Dungiven A6,Legavallon Road,Gelvin Road,Peter's Road,Legavallon Road,Drumsurn Road,Gortnagross Road,Gelvin Road,Derryork Road,Ballyquin Road,Church Station Main Street Dungiven",
+      "returnRoute": "Ballyquin Road,Main Street Dungiven",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96895",
+      "coordinates": {
+        "latitude": 54.9266409,
+        "longitude": -6.9236545,
+        "label": "Dungiven"
       }
     },
     {
@@ -1922,6 +1956,40 @@
         "latitude": 54.596391,
         "longitude": -5.9301829,
         "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96892",
+      "title": "Newry, Mourne and Down District Council",
+      "date": "2027-03-17",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "location": "Downpatrick",
+      "route": "Downshire Estate,Ardglass Road,Edward Street,John Street,Irish Street,Market Street,Ballyduggan Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96892",
+      "coordinates": {
+        "latitude": 54.3279335,
+        "longitude": -5.71649,
+        "label": "Downpatrick"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96893",
+      "title": "Newry, Mourne and Down District Council",
+      "date": "2027-03-17",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "location": "Newry",
+      "route": "Albert Basin,Buttercrane Quay,Merchants Quay,Sugar Island,Kildare Street,The Mall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96893",
+      "coordinates": {
+        "latitude": 54.1775283,
+        "longitude": -6.337506,
+        "label": "Newry"
       }
     },
     {
