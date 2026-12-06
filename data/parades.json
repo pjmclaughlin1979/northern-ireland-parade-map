@@ -1,25 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-05T12:09:45+00:00",
+  "fetchedAt": "2026-12-06T12:06:28+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96841",
-      "title": "Strabane Royal British Legion",
-      "date": "2026-12-06",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "location": "Strabane",
-      "route": "Strabane Presbyterian Church Derry Road,Derry Road,Strabane War Memorial",
-      "returnRoute": "Strabane War Memorial,Derry Road,Strabane Presbyterian Church",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96841",
-      "coordinates": {
-        "latitude": 54.826115,
-        "longitude": -7.4627993,
-        "label": "Strabane"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96573",
       "title": "Hare's Corner Cooperative",
@@ -310,23 +293,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96842",
-      "title": "Rosary Crusade",
-      "date": "2026-12-12",
-      "startTime": "16:30",
-      "endTime": "17:30",
-      "location": "Belfast",
-      "route": "St Malachy's Church - Alfred Street,Clarence Street,Clarence Street West,Bains Place,Amelia Street,Great Victoria Street,Howard Street,Donegall Square South,Donegall Square East,Donegall Square North,Donegall Place,Castle Street,Chapel Lane",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96842",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96828",
       "title": "North West Fermanagh Vintage Club",
       "date": "2026-12-12",
@@ -412,23 +378,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96896",
-      "title": "Moira community",
-      "date": "2026-12-12",
-      "startTime": "18:30",
-      "endTime": "18:30",
-      "location": "Moira",
-      "route": "Backwood Road,Main Street,Main Street side road,Meeting Street",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96896",
-      "coordinates": {
-        "latitude": 54.4792925,
-        "longitude": -6.2301652,
-        "label": "Moira"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96861",
       "title": "Apprentice boys of Derry (larne Walker club)",
       "date": "2026-12-12",
@@ -477,6 +426,40 @@
         "latitude": 54.4228702,
         "longitude": -7.5950403,
         "label": "Ballinamallard"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96896",
+      "title": "Moira community",
+      "date": "2026-12-12",
+      "startTime": "18:30",
+      "endTime": "18:30",
+      "location": "Moira",
+      "route": "Backwood Road,Main Street,Main Street side road,Meeting Street",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96896",
+      "coordinates": {
+        "latitude": 54.4792925,
+        "longitude": -6.2301652,
+        "label": "Moira"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96842",
+      "title": "Rosary Crusade",
+      "date": "2026-12-12",
+      "startTime": "16:30",
+      "endTime": "17:30",
+      "location": "Belfast",
+      "route": "St Malachy's Church - Alfred Street,Clarence Street,Clarence Street West,Bains Place,Amelia Street,Great Victoria Street,Howard Street,Donegall Square South,Donegall Square East,Donegall Square North,Donegall Place,Castle Street,Chapel Lane",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96842",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
       }
     },
     {
@@ -548,6 +531,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96866",
+      "title": "Sion Mills Cricket Club",
+      "date": "2026-12-13",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "location": "Sion Mills",
+      "route": "Main Street,Albert Place vgia back lane from Main Street,Westview Terrace,New Street,Top of New Street,Westview Terrace,Westway,Seein Road,Seein Park,Seein road,Parkside Gardens,Seein Road (to rear lane of Linen Green for a short stop),Down Seein Road,Westway,Westview Terrace,Park Terrace,Main Street,Sycamore Avenue,Church Square,Back up Church Square to Sycamore Avenue,Larch Drive,Sycamore Avenue,Meadow Crescent,Sycamore Avenue,Marshall's Row,Churchside Court,Marshall's Row,Ballyfatten Park,Marshal's Row,Meadow Crescent,Primrose Park,Lismore Park,Ballyfatten Close,Lismore Grove,Lismore Park,Primrose Park,Meadow Crescent,Sycamore Avenue,Main Street,Sion Mills Community Assocation Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96866",
+      "coordinates": {
+        "latitude": 54.7878773,
+        "longitude": -7.4728557,
+        "label": "Sion Mills"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96694",
       "title": "Magical Christmas tractor run",
       "date": "2026-12-13",
@@ -579,23 +579,6 @@
         "latitude": 54.596391,
         "longitude": -5.9301829,
         "label": "Belfast"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96866",
-      "title": "Sion Mills Cricket Club",
-      "date": "2026-12-13",
-      "startTime": "18:00",
-      "endTime": "20:30",
-      "location": "Sion Mills",
-      "route": "Main Street,Albert Place vgia back lane from Main Street,Westview Terrace,New Street,Top of New Street,Westview Terrace,Westway,Seein Road,Seein Park,Seein road,Parkside Gardens,Seein Road (to rear lane of Linen Green for a short stop),Down Seein Road,Westway,Westview Terrace,Park Terrace,Main Street,Sycamore Avenue,Church Square,Back up Church Square to Sycamore Avenue,Larch Drive,Sycamore Avenue,Meadow Crescent,Sycamore Avenue,Marshall's Row,Churchside Court,Marshall's Row,Ballyfatten Park,Marshal's Row,Meadow Crescent,Primrose Park,Lismore Park,Ballyfatten Close,Lismore Grove,Lismore Park,Primrose Park,Meadow Crescent,Sycamore Avenue,Main Street,Sion Mills Community Assocation Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96866",
-      "coordinates": {
-        "latitude": 54.7878773,
-        "longitude": -7.4728557,
-        "label": "Sion Mills"
       }
     },
     {
@@ -650,23 +633,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
-      "title": "Dennett Valley Men's Shed",
-      "date": "2026-12-17",
-      "startTime": "10.00",
-      "endTime": "14:00",
-      "location": "Donemana",
-      "route": "Brook Road Donemana",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96902",
-      "coordinates": {
-        "latitude": 54.8738902,
-        "longitude": -7.3126042,
-        "label": "Donemana"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96797",
       "title": "BayBurn Community Association",
       "date": "2026-12-17",
@@ -681,6 +647,23 @@
         "latitude": 54.658431,
         "longitude": -5.727932,
         "label": "Crawfordsburn"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
+      "title": "Dennett Valley Men's Shed",
+      "date": "2026-12-17",
+      "startTime": "10.00",
+      "endTime": "14:00",
+      "location": "Donemana",
+      "route": "Brook Road Donemana",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96902",
+      "coordinates": {
+        "latitude": 54.8738902,
+        "longitude": -7.3126042,
+        "label": "Donemana"
       }
     },
     {
@@ -752,20 +735,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96871",
-      "title": "seaforde working vintage club ltd",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96534",
+      "title": "Fermanagh Scouts/ScoutsNI",
       "date": "2026-12-19",
-      "startTime": "17:15",
-      "endTime": "17:15",
-      "location": "Seaforde",
-      "route": "Seaforde Road,Newcastle Road,Main Street Clough,Dundrum Road,Belfast Road,Main Street Dundrum,Dundrum Road Newcastle,Main Street Newcastle/Central Promenade,Bryansford Road Newcastle,Shimna Road,Dundrum Road,Main Street Dundrum,Belfast Road,Mountpanther Farm Park BT30 8SJ",
+      "startTime": "16:20",
+      "endTime": "16:30",
+      "location": "Enniskillen",
+      "route": "St Michael's Church - Darling Street Enniskillen,St Macartan's Cathedral - Church Street Enniskillen",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96871",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96534",
       "coordinates": {
-        "latitude": 54.3071475,
-        "longitude": -5.8414557,
-        "label": "Seaforde"
+        "latitude": 54.3448171,
+        "longitude": -7.638907,
+        "label": "Enniskillen"
       }
     },
     {
@@ -786,20 +769,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96534",
-      "title": "Fermanagh Scouts/ScoutsNI",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96871",
+      "title": "seaforde working vintage club ltd",
       "date": "2026-12-19",
-      "startTime": "16:20",
-      "endTime": "16:30",
-      "location": "Enniskillen",
-      "route": "St Michael's Church - Darling Street Enniskillen,St Macartan's Cathedral - Church Street Enniskillen",
+      "startTime": "17:15",
+      "endTime": "17:15",
+      "location": "Seaforde",
+      "route": "Seaforde Road,Newcastle Road,Main Street Clough,Dundrum Road,Belfast Road,Main Street Dundrum,Dundrum Road Newcastle,Main Street Newcastle/Central Promenade,Bryansford Road Newcastle,Shimna Road,Dundrum Road,Main Street Dundrum,Belfast Road,Mountpanther Farm Park BT30 8SJ",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96534",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96871",
       "coordinates": {
-        "latitude": 54.3448171,
-        "longitude": -7.638907,
-        "label": "Enniskillen"
+        "latitude": 54.3071475,
+        "longitude": -5.8414557,
+        "label": "Seaforde"
       }
     },
     {
