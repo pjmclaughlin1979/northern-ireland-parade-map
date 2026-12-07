@@ -1,40 +1,23 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-06T12:06:28+00:00",
+  "fetchedAt": "2026-12-07T13:42:53+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96573",
-      "title": "Hare's Corner Cooperative",
-      "date": "2026-12-07",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96767",
+      "title": "Brookeborough Women's Group",
+      "date": "2026-12-08",
       "startTime": "19:00",
       "endTime": "19:30",
-      "location": "Garvagh",
-      "route": "Kilrea Road Garvagh,Main Street Garvagh,Former Garvagh High School Site grounds",
+      "location": "Brookeborough",
+      "route": "St House Brookeborough,Controlled Primary School",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96573",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96767",
       "coordinates": {
-        "latitude": 54.982536,
-        "longitude": -6.6877148,
-        "label": "Garvagh"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96810",
-      "title": "Christmas Light Switch on",
-      "date": "2026-12-07",
-      "startTime": "18:30",
-      "endTime": "20:30",
-      "location": "Artigarvan",
-      "route": "Berryhill Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96810",
-      "coordinates": {
-        "latitude": 54.8559044,
-        "longitude": -7.4079831,
-        "label": "Artigarvan"
+        "latitude": 54.3151816,
+        "longitude": -7.4066823,
+        "label": "Brookeborough"
       }
     },
     {
@@ -52,23 +35,6 @@
         "latitude": 55.1315912,
         "longitude": -6.671861,
         "label": "Coleraine"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96767",
-      "title": "Brookeborough Women's Group",
-      "date": "2026-12-08",
-      "startTime": "19:00",
-      "endTime": "19:30",
-      "location": "Brookeborough",
-      "route": "St House Brookeborough,Controlled Primary School",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96767",
-      "coordinates": {
-        "latitude": 54.3151816,
-        "longitude": -7.4066823,
-        "label": "Brookeborough"
       }
     },
     {
@@ -137,23 +103,6 @@
         "latitude": 54.5128552,
         "longitude": -7.4576175,
         "label": "Dromore"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96829",
-      "title": "Annaclone and Magherally Young Farmers Club",
-      "date": "2026-12-11",
-      "startTime": "19:30",
-      "endTime": "22:00",
-      "location": "Banbridge",
-      "route": "Arderys Lane,A26 Newry Road,Tullyear Avenue,Old Newry Road,Scarva Street,B3 Main street Loughbrickland,Grovehill Road,Ballynanny Road,Dooghary Road,Ballydown Road,A50 Castlewellen Road,Bridge Street,Newry Street,Newry Road,Arderys Lane",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96829",
-      "coordinates": {
-        "latitude": 54.3514168,
-        "longitude": -6.2714623,
-        "label": "Banbridge"
       }
     },
     {
@@ -633,23 +582,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96797",
-      "title": "BayBurn Community Association",
-      "date": "2026-12-17",
-      "startTime": "18:30",
-      "endTime": "20:00",
-      "location": "Crawfordsburn",
-      "route": "Station Square,Bridge Road,Golf Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96797",
-      "coordinates": {
-        "latitude": 54.658431,
-        "longitude": -5.727932,
-        "label": "Crawfordsburn"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
       "title": "Dennett Valley Men's Shed",
       "date": "2026-12-17",
@@ -681,6 +613,23 @@
         "latitude": 55.0504857,
         "longitude": -6.9505134,
         "label": "Limavady"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96797",
+      "title": "BayBurn Community Association",
+      "date": "2026-12-17",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "location": "Crawfordsburn",
+      "route": "Station Square,Bridge Road,Golf Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96797",
+      "coordinates": {
+        "latitude": 54.658431,
+        "longitude": -5.727932,
+        "label": "Crawfordsburn"
       }
     },
     {
@@ -854,6 +803,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96869",
+      "title": "Tynan and Armagh Hunt",
+      "date": "2026-12-26",
+      "startTime": "12:30",
+      "endTime": "17:00",
+      "location": "Killylea",
+      "route": "Lisagally Road (Zweckers Yard),Fellowshall Road,Killylea Road,Kennedies Road,College Hall Lane,Tynan Village,Derryhaw Road,Fellowshall Road,Canavapole Road,Fellowshall Road,Drum Lane,Lisagally Road (Zweckers Yard)",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96869",
+      "coordinates": {
+        "latitude": 54.3479274,
+        "longitude": -6.7758394,
+        "label": "Killylea"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96898",
       "title": "North West Fermanagh Vintage Club",
       "date": "2026-12-26",
@@ -885,40 +851,6 @@
         "latitude": 54.3448171,
         "longitude": -7.638907,
         "label": "Enniskillen"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96869",
-      "title": "Tynan and Armagh Hunt",
-      "date": "2026-12-26",
-      "startTime": "12:30",
-      "endTime": "17:00",
-      "location": "Killylea",
-      "route": "Lisagally Road (Zweckers Yard),Fellowshall Road,Killylea Road,Kennedies Road,College Hall Lane,Tynan Village,Derryhaw Road,Fellowshall Road,Canavapole Road,Fellowshall Road,Drum Lane,Lisagally Road (Zweckers Yard)",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96869",
-      "coordinates": {
-        "latitude": 54.3479274,
-        "longitude": -6.7758394,
-        "label": "Killylea"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "title": "Cranagh Hall Committee",
-      "date": "2026-12-27",
-      "startTime": "12:30",
-      "endTime": "13:00",
-      "location": "Cranagh",
-      "route": "Cranagh Hall,Glenelly Road",
-      "returnRoute": "Glenelly Road,Cranagh Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "coordinates": {
-        "latitude": 55.2173922,
-        "longitude": -6.1463841,
-        "label": "Lough na Cranagh"
       }
     },
     {
@@ -956,6 +888,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "title": "Cranagh Hall Committee",
+      "date": "2026-12-27",
+      "startTime": "12:30",
+      "endTime": "13:00",
+      "location": "Cranagh",
+      "route": "Cranagh Hall,Glenelly Road",
+      "returnRoute": "Glenelly Road,Cranagh Hall",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "coordinates": {
+        "latitude": 55.2173922,
+        "longitude": -6.1463841,
+        "label": "Lough na Cranagh"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96867",
       "title": "WILLIAM WRIGHT TRUCK & TRACTOR RUN",
       "date": "2026-12-27",
@@ -990,23 +939,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "title": "Mourne Vintage Club",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Annalong",
-      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "coordinates": {
-        "latitude": 54.1075749,
-        "longitude": -5.8972213,
-        "label": "Annalong"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96432",
       "title": "Sports Academy George/North Coast Leisure",
       "date": "2026-12-28",
@@ -1021,6 +953,23 @@
         "latitude": 55.2045078,
         "longitude": -6.6528595,
         "label": "Portrush"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "title": "Mourne Vintage Club",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Annalong",
+      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "coordinates": {
+        "latitude": 54.1075749,
+        "longitude": -5.8972213,
+        "label": "Annalong"
       }
     },
     {
@@ -1092,6 +1041,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96903",
+      "title": "Markethill District LOL No. 10",
+      "date": "2027-01-01",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "location": "Markethill",
+      "route": "Masonic Hall,Main Street,The Square",
+      "returnRoute": "The Square Markethill,Newry Street,Newry Street,Main Street,Masonic Hall",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96903",
+      "coordinates": {
+        "latitude": 54.2968976,
+        "longitude": -6.5209906,
+        "label": "Markethill"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96845",
       "title": "Tynan and Armagh Hunt",
       "date": "2027-01-01",
@@ -1126,23 +1092,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96903",
-      "title": "Markethill District LOL No. 10",
-      "date": "2027-01-01",
-      "startTime": "18:30",
-      "endTime": "19:00",
-      "location": "Markethill",
-      "route": "Masonic Hall,Main Street,The Square",
-      "returnRoute": "The Square Markethill,Newry Street,Newry Street,Main Street,Masonic Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96903",
-      "coordinates": {
-        "latitude": 54.2968976,
-        "longitude": -6.5209906,
-        "label": "Markethill"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96479",
       "title": "Livingstone Family",
       "date": "2027-01-02",
@@ -1166,7 +1115,7 @@
       "startTime": "15:30",
       "endTime": "16:30",
       "location": "Belfast",
-      "route": "Sinclair Street,Sandown Road,Upper Newtownards Raod,Earlswood Road,Kincora Avenue,Eastleigh Drive,Upper Newtownards Road,North Road,Kirkliston Park,Kirkliston Gardens,Holland Crescent,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
+      "route": "Beacon Chuch Hall,North Road,Kikliston Park,Holland Drive,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Earlswood Road,Kincora Acenuve,Eastleigh Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
       "returnRoute": "",
       "contentious": false,
       "link": "https://www.paradescommission.org/viewparade.aspx?id=96631",
@@ -1191,6 +1140,23 @@
         "latitude": 54.9529347,
         "longitude": -6.3580302,
         "label": "Glarryford"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96906",
+      "title": "Rathfriland Young Farmers",
+      "date": "2027-01-09",
+      "startTime": "12:00",
+      "endTime": "15:00",
+      "location": "Rathfriland",
+      "route": "Island Bog Road,Banbridge Road,Lissize Road,Ballinsaskeagh Road,Tullyquilly Road,Longstone Hill Road,Newry Road,Lurgancahone Road,Drumlough Road,Drumlough School Road,Cross Road,Hilltown Road,Castlewellan Road,Drumdreenagh Road,Tirkelly Road,Ballyroney Road,Island Bog Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96906",
+      "coordinates": {
+        "latitude": 54.2381785,
+        "longitude": -6.1603136,
+        "label": "Rathfriland"
       }
     },
     {
@@ -1466,6 +1432,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96905",
+      "title": "Earl of Ern LOL 647",
+      "date": "2027-05-14",
+      "startTime": "19:30",
+      "endTime": "20:30",
+      "location": "Newtownabbey",
+      "route": "Clonmore Green,Crossreagh Drive,Carnreagh Bend,Derrycoole Way,Grainon Way,Glenbane Avenue,Glanroy Terrace,Old Irish Highway,O'Neill Road,Knockenagh Avenue,Tulleevin Drive,Knockenagh Avenue,Doagh Road,Car Park of Cloughfern Protestant Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96905",
+      "coordinates": {
+        "latitude": 54.6778816,
+        "longitude": -5.9249199,
+        "label": "Newtownabbey"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96856",
       "title": "RBL Bangor Branch",
       "date": "2027-05-23",
@@ -1483,23 +1466,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96483",
-      "title": "Threshold Sports",
-      "date": "2027-06-19",
-      "startTime": "06:15",
-      "endTime": "22:00",
-      "location": "Ballintoy",
-      "route": "Larrybane Quarry Ballintoy,Harbour Road,Whitepark Road,Portbradden Road,Dunseverick Road (off road coastal path),Ballaghmore Road,Dunluce Road,Main Street Bushmills,Dunluce Road (off road),Sand Dune Terrace,Causeway Street (off road),Dunluce Avenue,Crocknamack Road,Portstewart Road (off road),Blackrock Road,Portstewart Road (off road),Kinora Terrace Portstewart,Atlantic Circle,The Promenade,Coleraine Road,Portstewart Road,Ulster University Coleraine",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96483",
-      "coordinates": {
-        "latitude": 55.2367811,
-        "longitude": -6.3593257,
-        "label": "Ballintoy"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96445",
       "title": "Carrickfergus & District Senior Gateway Club",
       "date": "2027-06-19",
@@ -1514,6 +1480,23 @@
         "latitude": 54.7136165,
         "longitude": -5.8073112,
         "label": "Carrickfergus"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96483",
+      "title": "Threshold Sports",
+      "date": "2027-06-19",
+      "startTime": "06:15",
+      "endTime": "22:00",
+      "location": "Ballintoy",
+      "route": "Larrybane Quarry Ballintoy,Harbour Road,Whitepark Road,Portbradden Road,Dunseverick Road (off road coastal path),Ballaghmore Road,Dunluce Road,Main Street Bushmills,Dunluce Road (off road),Sand Dune Terrace,Causeway Street (off road),Dunluce Avenue,Crocknamack Road,Portstewart Road (off road),Blackrock Road,Portstewart Road (off road),Kinora Terrace Portstewart,Atlantic Circle,The Promenade,Coleraine Road,Portstewart Road,Ulster University Coleraine",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96483",
+      "coordinates": {
+        "latitude": 55.2367811,
+        "longitude": -6.3593257,
+        "label": "Ballintoy"
       }
     },
     {
