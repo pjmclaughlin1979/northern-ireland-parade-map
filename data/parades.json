@@ -1,42 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-07T13:42:53+00:00",
+  "fetchedAt": "2026-12-08T14:36:35+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96767",
-      "title": "Brookeborough Women's Group",
-      "date": "2026-12-08",
-      "startTime": "19:00",
-      "endTime": "19:30",
-      "location": "Brookeborough",
-      "route": "St House Brookeborough,Controlled Primary School",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96767",
-      "coordinates": {
-        "latitude": 54.3151816,
-        "longitude": -7.4066823,
-        "label": "Brookeborough"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96901",
-      "title": "Causeway Coast and Glens PSNI",
-      "date": "2026-12-08",
-      "startTime": "21:05",
-      "endTime": "21:05",
-      "location": "Coleraine",
-      "route": "Church Street, Coleraine,New Row, Coleraine,New Row Presbyterian Church Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96901",
-      "coordinates": {
-        "latitude": 55.1315912,
-        "longitude": -6.671861,
-        "label": "Coleraine"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96799",
       "title": "Alexandra Presbyterian Church",
@@ -401,7 +367,7 @@
       "startTime": "16:30",
       "endTime": "17:30",
       "location": "Belfast",
-      "route": "St Malachy's Church - Alfred Street,Clarence Street,Clarence Street West,Bains Place,Amelia Street,Great Victoria Street,Howard Street,Donegall Square South,Donegall Square East,Donegall Square North,Donegall Place,Castle Street,Chapel Lane",
+      "route": "St Malachy's Church - Alfred Street,Clarence Street,Clarence Street West,McClintock Street, Franklin Street,Amelia Street,Great Victoria Street,Howard Street,Donegall Square South,Donegall Square East,Donegall Square North,Donegall Place,Castle Street,Chapel Lane",
       "returnRoute": "",
       "contentious": false,
       "link": "https://www.paradescommission.org/viewparade.aspx?id=96842",
