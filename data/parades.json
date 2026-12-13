@@ -1,127 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-12T18:27:20+00:00",
+  "fetchedAt": "2026-12-13T17:56:44+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96814",
-      "title": "Ballymacnab Easter Commemoration Committee",
-      "date": "2026-12-13",
-      "startTime": "14:30",
-      "endTime": "14:30",
-      "location": "Ballymacnab",
-      "route": "Ballymacnab Road,Newtownhamilton Road",
-      "returnRoute": "Newtownhamilton Road,Ballymacnab Road",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96814",
-      "coordinates": {
-        "latitude": 54.2824314,
-        "longitude": -6.6227278,
-        "label": "Ballymacnab Road"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96909",
-      "title": "Dunloy Cuchullains GA & CC",
-      "date": "2026-12-13",
-      "startTime": "21:30",
-      "endTime": "23:00",
-      "location": "Dunloy",
-      "route": "Bellaghy Road,Tullaghan Road,Bridge Road,Dunloy GAA grounds",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96909",
-      "coordinates": {
-        "latitude": 55.0111673,
-        "longitude": -6.4111633,
-        "label": "Dunloy"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96676",
-      "title": "Lurgan District LOL No 6",
-      "date": "2026-12-13",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "location": "Lurgan",
-      "route": "Brownlow House,Windsor Avenue,High Street,Queen Street,Queen Street Methodist Church",
-      "returnRoute": "Queen Street Methodist Church,Queen Street,High Street,Windsor Avenue,Brownlow House",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96676",
-      "coordinates": {
-        "latitude": 54.460824,
-        "longitude": -6.3292491,
-        "label": "Lurgan"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96813",
-      "title": "Tullylagan Pony Club",
-      "date": "2026-12-13",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "location": "Moneymore",
-      "route": "GAA Pitch,Springhill Road/Conyngham Street,Hammond Street,Bridger Street,Cookstown Road,Ministers Walk,Turnaface Road,Langford Street,Moneymore Main Street,Conyngham Street,Springhill Road,Springhill House,GAA Ground",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96813",
-      "coordinates": {
-        "latitude": 54.6915514,
-        "longitude": -6.6703019,
-        "label": "Moneymore"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96694",
-      "title": "Magical Christmas tractor run",
-      "date": "2026-12-13",
-      "startTime": "17:30",
-      "endTime": "21:00",
-      "location": "Coagh",
-      "route": "Ballinderry B160,Ballyronan B160,Fair Hill,King Street,Church Street,Broad Street,Moneymore Road,A29,Old town Street,James’s Street,Chapel Street,Fountain Road,Coagh Road,Littlebridge Road,Ballinderry",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96694",
-      "coordinates": {
-        "latitude": 54.6478693,
-        "longitude": -6.6184389,
-        "label": "Coagh"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96849",
-      "title": "Annadale and Haywood Residents Association",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "location": "Belfast",
-      "route": "Candahar Street,Delhi Parade",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96849",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96866",
-      "title": "Sion Mills Cricket Club",
-      "date": "2026-12-13",
-      "startTime": "18:00",
-      "endTime": "20:30",
-      "location": "Sion Mills",
-      "route": "Main Street,Albert Place vgia back lane from Main Street,Westview Terrace,New Street,Top of New Street,Westview Terrace,Westway,Seein Road,Seein Park,Seein road,Parkside Gardens,Seein Road (to rear lane of Linen Green for a short stop),Down Seein Road,Westway,Westview Terrace,Park Terrace,Main Street,Sycamore Avenue,Church Square,Back up Church Square to Sycamore Avenue,Larch Drive,Sycamore Avenue,Meadow Crescent,Sycamore Avenue,Marshall's Row,Churchside Court,Marshall's Row,Ballyfatten Park,Marshal's Row,Meadow Crescent,Primrose Park,Lismore Park,Ballyfatten Close,Lismore Grove,Lismore Park,Primrose Park,Meadow Crescent,Sycamore Avenue,Main Street,Sion Mills Community Assocation Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96866",
-      "coordinates": {
-        "latitude": 54.7878773,
-        "longitude": -7.4728557,
-        "label": "Sion Mills"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96803",
       "title": "Skeoge Community Association",
@@ -174,6 +55,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
+      "title": "Dennett Valley Men's Shed",
+      "date": "2026-12-17",
+      "startTime": "10.00",
+      "endTime": "14:00",
+      "location": "Donemana",
+      "route": "Brook Road Donemana",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96902",
+      "coordinates": {
+        "latitude": 54.8738902,
+        "longitude": -7.3126042,
+        "label": "Donemana"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96797",
       "title": "BayBurn Community Association",
       "date": "2026-12-17",
@@ -188,23 +86,6 @@
         "latitude": 54.658431,
         "longitude": -5.727932,
         "label": "Crawfordsburn"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96858",
-      "title": "ABOD No Surrender Club Limavady Branch",
-      "date": "2026-12-17",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": "Limavady",
-      "route": "Lower Main Street (Outside Rangers Club),Connell Street,Irish Green Street,Catherine Street,Linenhall Street,Main Street,Ballyclose Street,Church Street,Alexander Road upper entrance (Stop to burn effigy at carpark at Backburn Path),Alexander Road lower entrance,Lower Main Street (Outside Rangers Club)",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96858",
-      "coordinates": {
-        "latitude": 55.0504857,
-        "longitude": -6.9505134,
-        "label": "Limavady"
       }
     },
     {
@@ -225,20 +106,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
-      "title": "Dennett Valley Men's Shed",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96858",
+      "title": "ABOD No Surrender Club Limavady Branch",
       "date": "2026-12-17",
-      "startTime": "10.00",
-      "endTime": "14:00",
-      "location": "Donemana",
-      "route": "Brook Road Donemana",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": "Limavady",
+      "route": "Lower Main Street (Outside Rangers Club),Connell Street,Irish Green Street,Catherine Street,Linenhall Street,Main Street,Ballyclose Street,Church Street,Alexander Road upper entrance (Stop to burn effigy at carpark at Backburn Path),Alexander Road lower entrance,Lower Main Street (Outside Rangers Club)",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96902",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96858",
       "coordinates": {
-        "latitude": 54.8738902,
-        "longitude": -7.3126042,
-        "label": "Donemana"
+        "latitude": 55.0504857,
+        "longitude": -6.9505134,
+        "label": "Limavady"
       }
     },
     {
@@ -293,6 +174,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96871",
+      "title": "seaforde working vintage club ltd",
+      "date": "2026-12-19",
+      "startTime": "17:15",
+      "endTime": "17:15",
+      "location": "Seaforde",
+      "route": "Seaforde Road,Newcastle Road,Main Street Clough,Dundrum Road,Belfast Road,Main Street Dundrum,Dundrum Road Newcastle,Main Street Newcastle/Central Promenade,Bryansford Road Newcastle,Shimna Road,Dundrum Road,Main Street Dundrum,Belfast Road,Mountpanther Farm Park BT30 8SJ",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96871",
+      "coordinates": {
+        "latitude": 54.3071475,
+        "longitude": -5.8414557,
+        "label": "Seaforde"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96534",
       "title": "Fermanagh Scouts/ScoutsNI",
       "date": "2026-12-19",
@@ -327,20 +225,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96871",
-      "title": "seaforde working vintage club ltd",
-      "date": "2026-12-19",
-      "startTime": "17:15",
-      "endTime": "17:15",
-      "location": "Seaforde",
-      "route": "Seaforde Road,Newcastle Road,Main Street Clough,Dundrum Road,Belfast Road,Main Street Dundrum,Dundrum Road Newcastle,Main Street Newcastle/Central Promenade,Bryansford Road Newcastle,Shimna Road,Dundrum Road,Main Street Dundrum,Belfast Road,Mountpanther Farm Park BT30 8SJ",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96890",
+      "title": "Beechmount Residents Collective",
+      "date": "2026-12-20",
+      "startTime": "16:15",
+      "endTime": "18:00",
+      "location": "Belfast",
+      "route": "Beechmount Avenue,Beechmount Pass,Beechmount Grove",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96871",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96890",
       "coordinates": {
-        "latitude": 54.3071475,
-        "longitude": -5.8414557,
-        "label": "Seaforde"
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
       }
     },
     {
@@ -358,23 +256,6 @@
         "latitude": 54.4796875,
         "longitude": -6.4031417,
         "label": "Derrymacash"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96890",
-      "title": "Beechmount Residents Collective",
-      "date": "2026-12-20",
-      "startTime": "16:15",
-      "endTime": "18:00",
-      "location": "Belfast",
-      "route": "Beechmount Avenue,Beechmount Pass,Beechmount Grove",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96890",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
       }
     },
     {
@@ -548,23 +429,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "title": "Mourne Vintage Club",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Annalong",
-      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "coordinates": {
-        "latitude": 54.1075749,
-        "longitude": -5.8972213,
-        "label": "Annalong"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96432",
       "title": "Sports Academy George/North Coast Leisure",
       "date": "2026-12-28",
@@ -579,6 +443,23 @@
         "latitude": 55.2045078,
         "longitude": -6.6528595,
         "label": "Portrush"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "title": "Mourne Vintage Club",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Annalong",
+      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "coordinates": {
+        "latitude": 54.1075749,
+        "longitude": -5.8972213,
+        "label": "Annalong"
       }
     },
     {
@@ -650,20 +531,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96845",
-      "title": "Tynan and Armagh Hunt",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96895",
+      "title": "Dungiven Presbyterian",
       "date": "2027-01-01",
-      "startTime": "12:00",
-      "endTime": "15:30",
-      "location": "Richhill",
-      "route": "Corcreevy Road,Tirnascobe Road,Corcreevy Road",
-      "returnRoute": "",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "location": "Dungiven",
+      "route": "Church Station Hall Dungiven,Main Street Dungiven A6,Legavallon Road,Gelvin Road,Peter's Road,Legavallon Road,Drumsurn Road,Gortnagross Road,Gelvin Road,Derryork Road,Ballyquin Road,Church Station Main Street Dungiven",
+      "returnRoute": "Ballyquin Road,Main Street Dungiven",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96845",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96895",
       "coordinates": {
-        "latitude": 54.3710151,
-        "longitude": -6.5487914,
-        "label": "Richhill"
+        "latitude": 54.9266409,
+        "longitude": -6.9236545,
+        "label": "Dungiven"
       }
     },
     {
@@ -677,6 +558,23 @@
       "returnRoute": "",
       "contentious": false,
       "link": "https://www.paradescommission.org/viewparade.aspx?id=96846",
+      "coordinates": {
+        "latitude": 54.3710151,
+        "longitude": -6.5487914,
+        "label": "Richhill"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96845",
+      "title": "Tynan and Armagh Hunt",
+      "date": "2027-01-01",
+      "startTime": "12:00",
+      "endTime": "15:30",
+      "location": "Richhill",
+      "route": "Corcreevy Road,Tirnascobe Road,Corcreevy Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96845",
       "coordinates": {
         "latitude": 54.3710151,
         "longitude": -6.5487914,
@@ -701,23 +599,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96895",
-      "title": "Dungiven Presbyterian",
-      "date": "2027-01-01",
-      "startTime": "10:30",
-      "endTime": "11:30",
-      "location": "Dungiven",
-      "route": "Church Station Hall Dungiven,Main Street Dungiven A6,Legavallon Road,Gelvin Road,Peter's Road,Legavallon Road,Drumsurn Road,Gortnagross Road,Gelvin Road,Derryork Road,Ballyquin Road,Church Station Main Street Dungiven",
-      "returnRoute": "Ballyquin Road,Main Street Dungiven",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96895",
-      "coordinates": {
-        "latitude": 54.9266409,
-        "longitude": -6.9236545,
-        "label": "Dungiven"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96479",
       "title": "Livingstone Family",
       "date": "2027-01-02",
@@ -732,23 +613,6 @@
         "latitude": 54.3481977,
         "longitude": -6.6540432,
         "label": "Armagh"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "title": "kilroot true blues",
-      "date": "2027-01-09",
-      "startTime": "14:30",
-      "endTime": "14:00",
-      "location": "Carrickfergus",
-      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "coordinates": {
-        "latitude": 54.7136165,
-        "longitude": -5.8073112,
-        "label": "Carrickfergus"
       }
     },
     {
@@ -800,6 +664,23 @@
         "latitude": 54.2381785,
         "longitude": -6.1603136,
         "label": "Rathfriland"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "title": "kilroot true blues",
+      "date": "2027-01-09",
+      "startTime": "14:30",
+      "endTime": "14:00",
+      "location": "Carrickfergus",
+      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "coordinates": {
+        "latitude": 54.7136165,
+        "longitude": -5.8073112,
+        "label": "Carrickfergus"
       }
     },
     {
