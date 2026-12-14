@@ -1,25 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-13T17:56:44+00:00",
+  "fetchedAt": "2026-12-14T19:31:08+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96803",
-      "title": "Skeoge Community Association",
-      "date": "2026-12-14",
-      "startTime": "16:00",
-      "endTime": "19:00",
-      "location": "Derry",
-      "route": "Skeoge Community Hub Car Park,Clon Dara,Clon Elagh,Glenabbey Estate, Glenabbey Drive, Glenabbey Park, Glenabbey Street,Beraghvale, Glenabbey Hub,Skeoge Link Road,Clon Dara,Skeoge Community Hub Car Park",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96803",
-      "coordinates": {
-        "latitude": 54.9978678,
-        "longitude": -7.3213056,
-        "label": "Derry/Londonderry"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96894",
       "title": "River Radio",
@@ -596,6 +579,23 @@
         "latitude": 54.2968976,
         "longitude": -6.5209906,
         "label": "Markethill"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96916",
+      "title": "Kilcronaghan Parish Church",
+      "date": "2027-01-02",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "location": "Tobermore",
+      "route": "Kilcronaghan Church Tobermore,Tobermore Main Street,Magherafelt Road,Rainey School,Desertmartin,Draperstown,Roundabout,Tobermore,Main Street,Turn at SB's Old Garage,Tobermore Main Street,Church Car Park",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96916",
+      "coordinates": {
+        "latitude": 54.8119443,
+        "longitude": -6.7076173,
+        "label": "Tobermore"
       }
     },
     {
