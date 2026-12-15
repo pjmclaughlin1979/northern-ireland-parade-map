@@ -1,25 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-14T19:31:08+00:00",
+  "fetchedAt": "2026-12-15T23:21:23+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96894",
-      "title": "River Radio",
-      "date": "2026-12-15",
-      "startTime": "10:00",
-      "endTime": "11:15",
-      "location": "Derry",
-      "route": "Guildhall Square,Shipquay Street,Bank Place,The Walls (Anti-clockwise),Bank Place,Shipquay Street,Guildhall Square",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96894",
-      "coordinates": {
-        "latitude": 54.9978678,
-        "longitude": -7.3213056,
-        "label": "Derry/Londonderry"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96864",
       "title": "Irish Street Community Centre",
@@ -703,7 +686,7 @@
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96907",
       "title": "City Centre Churches",
-      "date": "2027-01-19",
+      "date": "2027-01-18",
       "startTime": "18:30",
       "endTime": "20:00",
       "location": "Derry-Londonderry",
@@ -749,6 +732,23 @@
         "latitude": 55.1313382,
         "longitude": -6.326702,
         "label": "Armoy"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96917",
+      "title": "Curragh Young Farmers Club",
+      "date": "2027-01-30",
+      "startTime": "12:00",
+      "endTime": "15:00",
+      "location": "Maghera",
+      "route": "Curragh Orange Hall,Crew Road,Station Road,Church Street,Carricknakielt Road,Hillhead Road,Moyola Road,Main Street,Magherafelt Road,Castledawson Road,Church Street,Broad Street,Rainey Street,Tobermore Rod,Grange Road,Magherafelt Road,Maghera Road,Hall Street,Main Street,Station Road,Crew Road,Curragh Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96917",
+      "coordinates": {
+        "latitude": 54.8448023,
+        "longitude": -6.6718648,
+        "label": "Maghera"
       }
     },
     {

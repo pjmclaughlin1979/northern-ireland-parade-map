@@ -843,5 +843,10 @@
     "latitude": 54.9266409,
     "longitude": -6.9236545,
     "label": "Dungiven"
+  },
+  "Maghera": {
+    "latitude": 54.8448023,
+    "longitude": -6.6718648,
+    "label": "Maghera"
   }
 }
