@@ -1,59 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-15T23:21:23+00:00",
+  "fetchedAt": "2026-12-16T14:31:37+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96864",
-      "title": "Irish Street Community Centre",
-      "date": "2026-12-16",
-      "startTime": "17:00",
-      "endTime": "18:00",
-      "location": "Derry",
-      "route": "Finn Gardens,Bann Drive,Sheskin Gardens, Dennet Gardens,Erne Gardens, Bann Drive,Dennett Gardens,Mourne Drive,Bush Gardens, Bann Drive,Roe Gardens, Mourne Drive, Finn Gardens,Bann Drive,Irish Street Community Centre",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96864",
-      "coordinates": {
-        "latitude": 54.9978678,
-        "longitude": -7.3213056,
-        "label": "Derry/Londonderry"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
-      "title": "Dennett Valley Men's Shed",
-      "date": "2026-12-17",
-      "startTime": "10.00",
-      "endTime": "14:00",
-      "location": "Donemana",
-      "route": "Brook Road Donemana",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96902",
-      "coordinates": {
-        "latitude": 54.8738902,
-        "longitude": -7.3126042,
-        "label": "Donemana"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96797",
-      "title": "BayBurn Community Association",
-      "date": "2026-12-17",
-      "startTime": "18:30",
-      "endTime": "20:00",
-      "location": "Crawfordsburn",
-      "route": "Station Square,Bridge Road,Golf Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96797",
-      "coordinates": {
-        "latitude": 54.658431,
-        "longitude": -5.727932,
-        "label": "Crawfordsburn"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96913",
       "title": "NI Hospice Care",
@@ -86,6 +35,40 @@
         "latitude": 55.0504857,
         "longitude": -6.9505134,
         "label": "Limavady"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96797",
+      "title": "BayBurn Community Association",
+      "date": "2026-12-17",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "location": "Crawfordsburn",
+      "route": "Station Square,Bridge Road,Golf Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96797",
+      "coordinates": {
+        "latitude": 54.658431,
+        "longitude": -5.727932,
+        "label": "Crawfordsburn"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
+      "title": "Dennett Valley Men's Shed",
+      "date": "2026-12-17",
+      "startTime": "10.00",
+      "endTime": "14:00",
+      "location": "Donemana",
+      "route": "Brook Road Donemana",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96902",
+      "coordinates": {
+        "latitude": 54.8738902,
+        "longitude": -7.3126042,
+        "label": "Donemana"
       }
     },
     {
