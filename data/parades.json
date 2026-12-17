@@ -1,76 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-16T14:31:37+00:00",
+  "fetchedAt": "2026-12-17T09:59:34+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96913",
-      "title": "NI Hospice Care",
-      "date": "2026-12-17",
-      "startTime": "20:15",
-      "endTime": "21L00",
-      "location": "Belfast",
-      "route": "Fortwilliam College,Fortwilliam Park,Somerton Road,NI Hospice",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96913",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96858",
-      "title": "ABOD No Surrender Club Limavady Branch",
-      "date": "2026-12-17",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": "Limavady",
-      "route": "Lower Main Street (Outside Rangers Club),Connell Street,Irish Green Street,Catherine Street,Linenhall Street,Main Street,Ballyclose Street,Church Street,Alexander Road upper entrance (Stop to burn effigy at carpark at Backburn Path),Alexander Road lower entrance,Lower Main Street (Outside Rangers Club)",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96858",
-      "coordinates": {
-        "latitude": 55.0504857,
-        "longitude": -6.9505134,
-        "label": "Limavady"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96797",
-      "title": "BayBurn Community Association",
-      "date": "2026-12-17",
-      "startTime": "18:30",
-      "endTime": "20:00",
-      "location": "Crawfordsburn",
-      "route": "Station Square,Bridge Road,Golf Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96797",
-      "coordinates": {
-        "latitude": 54.658431,
-        "longitude": -5.727932,
-        "label": "Crawfordsburn"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96902",
-      "title": "Dennett Valley Men's Shed",
-      "date": "2026-12-17",
-      "startTime": "10.00",
-      "endTime": "14:00",
-      "location": "Donemana",
-      "route": "Brook Road Donemana",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96902",
-      "coordinates": {
-        "latitude": 54.8738902,
-        "longitude": -7.3126042,
-        "label": "Donemana"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96843",
       "title": "ABOD Killowen Mitchelburne Club",
@@ -123,6 +55,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96755",
+      "title": "Bryansford Parish Church",
+      "date": "2026-12-19",
+      "startTime": "14:00",
+      "endTime": "14:00",
+      "location": "Bryansford",
+      "route": "Bryansford Parish Church,Bryansford Road,Ballyhafry Road,Castlewellan Road,Newcastle Main Street,Bryansford Road,Bryansford Parish Church",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96755",
+      "coordinates": {
+        "latitude": 54.229121,
+        "longitude": -5.9345276,
+        "label": "Bryansford"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96871",
       "title": "seaforde working vintage club ltd",
       "date": "2026-12-19",
@@ -154,23 +103,6 @@
         "latitude": 54.3448171,
         "longitude": -7.638907,
         "label": "Enniskillen"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96755",
-      "title": "Bryansford Parish Church",
-      "date": "2026-12-19",
-      "startTime": "14:00",
-      "endTime": "14:00",
-      "location": "Bryansford",
-      "route": "Bryansford Parish Church,Bryansford Road,Ballyhafry Road,Castlewellan Road,Newcastle Main Street,Bryansford Road,Bryansford Parish Church",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96755",
-      "coordinates": {
-        "latitude": 54.229121,
-        "longitude": -5.9345276,
-        "label": "Bryansford"
       }
     },
     {
@@ -327,23 +259,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "title": "Cranagh Hall Committee",
-      "date": "2026-12-27",
-      "startTime": "12:30",
-      "endTime": "13:00",
-      "location": "Cranagh",
-      "route": "Cranagh Hall,Glenelly Road",
-      "returnRoute": "Glenelly Road,Cranagh Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "coordinates": {
-        "latitude": 55.2173922,
-        "longitude": -6.1463841,
-        "label": "Lough na Cranagh"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96873",
       "title": "Janet Leighton on behalf of Leukaemia Research NI",
       "date": "2026-12-27",
@@ -375,6 +290,23 @@
         "latitude": 54.3027363,
         "longitude": -6.1420802,
         "label": "Katesbridge"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "title": "Cranagh Hall Committee",
+      "date": "2026-12-27",
+      "startTime": "12:30",
+      "endTime": "13:00",
+      "location": "Cranagh",
+      "route": "Cranagh Hall,Glenelly Road",
+      "returnRoute": "Glenelly Road,Cranagh Hall",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "coordinates": {
+        "latitude": 55.2173922,
+        "longitude": -6.1463841,
+        "label": "Lough na Cranagh"
       }
     },
     {
@@ -497,23 +429,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96846",
-      "title": "Tynan and Armagh Hunt",
-      "date": "2027-01-01",
-      "startTime": "12:00",
-      "endTime": "15:30",
-      "location": "Richhill",
-      "route": "Corcreevy Road,Portadown Road,Mullinasilla Road,Mullabane Road,TIrnascobe Road,Corcreevy Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96846",
-      "coordinates": {
-        "latitude": 54.3710151,
-        "longitude": -6.5487914,
-        "label": "Richhill"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96845",
       "title": "Tynan and Armagh Hunt",
       "date": "2027-01-01",
@@ -524,6 +439,23 @@
       "returnRoute": "",
       "contentious": false,
       "link": "https://www.paradescommission.org/viewparade.aspx?id=96845",
+      "coordinates": {
+        "latitude": 54.3710151,
+        "longitude": -6.5487914,
+        "label": "Richhill"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96846",
+      "title": "Tynan and Armagh Hunt",
+      "date": "2027-01-01",
+      "startTime": "12:00",
+      "endTime": "15:30",
+      "location": "Richhill",
+      "route": "Corcreevy Road,Portadown Road,Mullinasilla Road,Mullabane Road,TIrnascobe Road,Corcreevy Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96846",
       "coordinates": {
         "latitude": 54.3710151,
         "longitude": -6.5487914,
@@ -582,6 +514,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "title": "kilroot true blues",
+      "date": "2027-01-09",
+      "startTime": "14:30",
+      "endTime": "14:00",
+      "location": "Carrickfergus",
+      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "coordinates": {
+        "latitude": 54.7136165,
+        "longitude": -5.8073112,
+        "label": "Carrickfergus"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
       "title": "Star of the North LOL 1053",
       "date": "2027-01-09",
@@ -630,23 +579,6 @@
         "latitude": 54.2381785,
         "longitude": -6.1603136,
         "label": "Rathfriland"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "title": "kilroot true blues",
-      "date": "2027-01-09",
-      "startTime": "14:30",
-      "endTime": "14:00",
-      "location": "Carrickfergus",
-      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "coordinates": {
-        "latitude": 54.7136165,
-        "longitude": -5.8073112,
-        "label": "Carrickfergus"
       }
     },
     {
@@ -769,40 +701,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96773",
-      "title": "Cormeen Rising Sons of William Flute Band",
-      "date": "2027-03-17",
-      "startTime": "19:00",
-      "endTime": "22:45",
-      "location": "Armagh",
-      "route": "Mall East,College Street,Market Street,Scotch Street,Barrack Street,Gaol Square,Mall East",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96773",
-      "coordinates": {
-        "latitude": 54.3481977,
-        "longitude": -6.6540432,
-        "label": "Armagh"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96463",
-      "title": "Belfast City Council",
-      "date": "2027-03-17",
-      "startTime": "13:30",
-      "endTime": "15:00",
-      "location": "Belfast",
-      "route": "Chichester Street,Victoria Street,High Street,Castle Place,Donegall Place",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96463",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96892",
       "title": "Newry, Mourne and Down District Council",
       "date": "2027-03-17",
@@ -834,6 +732,74 @@
         "latitude": 54.1775283,
         "longitude": -6.337506,
         "label": "Newry"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96918",
+      "title": "Derry City and Strabane District Council",
+      "date": "2027-03-17",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "location": "Derry",
+      "route": "Bishop Street Carpark,Bishop Street,Shipquay Street,Shipquay Place,Foyle Embankment,Harbour Square Roundabout,Great James Street,Strand Road,Strand Road Car Park",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96918",
+      "coordinates": {
+        "latitude": 54.9978678,
+        "longitude": -7.3213056,
+        "label": "Derry/Londonderry"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96919",
+      "title": "Derry City and Strabane District Council",
+      "date": "2027-03-17",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "location": "Strabane",
+      "route": "Melmount Road,Five Way Junction,Bridge Street,Market Street,Abercorn Square,Railway Street,Dock Street,Canal Street Carpark (North)",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96919",
+      "coordinates": {
+        "latitude": 54.826115,
+        "longitude": -7.4627993,
+        "label": "Strabane"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96463",
+      "title": "Belfast City Council",
+      "date": "2027-03-17",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "location": "Belfast",
+      "route": "Chichester Street,Victoria Street,High Street,Castle Place,Donegall Place",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96463",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96773",
+      "title": "Cormeen Rising Sons of William Flute Band",
+      "date": "2027-03-17",
+      "startTime": "19:00",
+      "endTime": "22:45",
+      "location": "Armagh",
+      "route": "Mall East,College Street,Market Street,Scotch Street,Barrack Street,Gaol Square,Mall East",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96773",
+      "coordinates": {
+        "latitude": 54.3481977,
+        "longitude": -6.6540432,
+        "label": "Armagh"
       }
     },
     {
@@ -1126,23 +1092,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96386",
-      "title": "Pride Of The Park Flute Band",
-      "date": "2027-07-12",
-      "startTime": "10:30",
-      "endTime": "11:15",
-      "location": "Armoy",
-      "route": "Carrowreagh Road,Main Street,Drones Road,Gracehill Road,Primary School",
-      "returnRoute": "Primary School,Gracehill Road,Drones Road,Main Street,Carrowreagh Road,Orange Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96386",
-      "coordinates": {
-        "latitude": 55.1313382,
-        "longitude": -6.326702,
-        "label": "Armoy"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96473",
       "title": "Skeogh LOL 861",
       "date": "2027-07-12",
@@ -1157,6 +1106,23 @@
         "latitude": 54.5128552,
         "longitude": -7.4576175,
         "label": "Dromore"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96386",
+      "title": "Pride Of The Park Flute Band",
+      "date": "2027-07-12",
+      "startTime": "10:30",
+      "endTime": "11:15",
+      "location": "Armoy",
+      "route": "Carrowreagh Road,Main Street,Drones Road,Gracehill Road,Primary School",
+      "returnRoute": "Primary School,Gracehill Road,Drones Road,Main Street,Carrowreagh Road,Orange Hall",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96386",
+      "coordinates": {
+        "latitude": 55.1313382,
+        "longitude": -6.326702,
+        "label": "Armoy"
       }
     },
     {
