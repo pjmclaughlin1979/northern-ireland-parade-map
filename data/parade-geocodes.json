@@ -848,5 +848,10 @@
     "latitude": 54.8448023,
     "longitude": -6.6718648,
     "label": "Maghera"
+  },
+  "Crossmaglen": {
+    "latitude": 54.077193,
+    "longitude": -6.607368,
+    "label": "Crossmaglen"
   }
 }

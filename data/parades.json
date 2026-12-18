@@ -1,42 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-17T09:59:34+00:00",
+  "fetchedAt": "2026-12-18T09:47:00+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96843",
-      "title": "ABOD Killowen Mitchelburne Club",
-      "date": "2026-12-18",
-      "startTime": "19:30",
-      "endTime": "20:15",
-      "location": "Coleraine",
-      "route": "Union Street,Railway Road,Kingsgate Street,Church Street,The Diamond,Bridge Street,Bann Bridge,Strand Road,Slip Road,Killowen Street,Shuttle Hill",
-      "returnRoute": "Shuttle Hill,Killowen Street,Waterside,Bann Bridge,Bridge Street,The Diamond,Church Street,Kingsgate Street,Long Commons,Brook Street,Union Street",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96843",
-      "coordinates": {
-        "latitude": 55.1315912,
-        "longitude": -6.671861,
-        "label": "Coleraine"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96687",
-      "title": "Larne Rugby Football Club",
-      "date": "2026-12-18",
-      "startTime": "19:00",
-      "endTime": "19:00",
-      "location": "Larne",
-      "route": "Main Road Glynn,Shore Road Glynn,Rectory Road Larne,Waterfall Road Larne,Crosshill Road Larne,Raloo Road Larne,Browndod Road Larne,Belfast Road Larne A8,Circular Road Larne,Quay Street Larne,Main Street Larne,High Street Larne,Glynn Road Larne,Bank Roa, Larne,Main Road Glynn",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96687",
-      "coordinates": {
-        "latitude": 54.8508458,
-        "longitude": -5.8183116,
-        "label": "Larne"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96784",
       "title": "Ballyblack Presbyterian Church",
@@ -174,23 +140,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96912",
-      "title": "South Tyrone Hunt Club",
-      "date": "2026-12-26",
-      "startTime": "12:00",
-      "endTime": "13:30",
-      "location": "Moy",
-      "route": "Killyman Road Moy",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96912",
-      "coordinates": {
-        "latitude": 54.4467386,
-        "longitude": -6.6911155,
-        "label": "Moy"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96898",
       "title": "North West Fermanagh Vintage Club",
       "date": "2026-12-26",
@@ -222,6 +171,23 @@
         "latitude": 54.3448171,
         "longitude": -7.638907,
         "label": "Enniskillen"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96912",
+      "title": "South Tyrone Hunt Club",
+      "date": "2026-12-26",
+      "startTime": "12:00",
+      "endTime": "13:30",
+      "location": "Moy",
+      "route": "Killyman Road Moy",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96912",
+      "coordinates": {
+        "latitude": 54.4467386,
+        "longitude": -6.6911155,
+        "label": "Moy"
       }
     },
     {
@@ -259,6 +225,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "title": "Cranagh Hall Committee",
+      "date": "2026-12-27",
+      "startTime": "12:30",
+      "endTime": "13:00",
+      "location": "Cranagh",
+      "route": "Cranagh Hall,Glenelly Road",
+      "returnRoute": "Glenelly Road,Cranagh Hall",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "coordinates": {
+        "latitude": 55.2173922,
+        "longitude": -6.1463841,
+        "label": "Lough na Cranagh"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96873",
       "title": "Janet Leighton on behalf of Leukaemia Research NI",
       "date": "2026-12-27",
@@ -293,20 +276,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "title": "Cranagh Hall Committee",
-      "date": "2026-12-27",
-      "startTime": "12:30",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "title": "Mourne Vintage Club",
+      "date": "2026-12-28",
+      "startTime": "11:00",
       "endTime": "13:00",
-      "location": "Cranagh",
-      "route": "Cranagh Hall,Glenelly Road",
-      "returnRoute": "Glenelly Road,Cranagh Hall",
+      "location": "Annalong",
+      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
+      "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
       "coordinates": {
-        "latitude": 55.2173922,
-        "longitude": -6.1463841,
-        "label": "Lough na Cranagh"
+        "latitude": 54.1075749,
+        "longitude": -5.8972213,
+        "label": "Annalong"
       }
     },
     {
@@ -324,23 +307,6 @@
         "latitude": 55.2045078,
         "longitude": -6.6528595,
         "label": "Portrush"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "title": "Mourne Vintage Club",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Annalong",
-      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "coordinates": {
-        "latitude": 54.1075749,
-        "longitude": -5.8972213,
-        "label": "Annalong"
       }
     },
     {
@@ -480,6 +446,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96923",
+      "title": "Ulster Defence Union",
+      "date": "2027-01-02",
+      "startTime": "19:00",
+      "endTime": "19:45",
+      "location": "Coleraine",
+      "route": "Lisnablagh Road,Harpur's Hill Shops on Ballycaste Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96923",
+      "coordinates": {
+        "latitude": 55.1315912,
+        "longitude": -6.671861,
+        "label": "Coleraine"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96916",
       "title": "Kilcronaghan Parish Church",
       "date": "2027-01-02",
@@ -514,23 +497,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "title": "kilroot true blues",
-      "date": "2027-01-09",
-      "startTime": "14:30",
-      "endTime": "14:00",
-      "location": "Carrickfergus",
-      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "coordinates": {
-        "latitude": 54.7136165,
-        "longitude": -5.8073112,
-        "label": "Carrickfergus"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
       "title": "Star of the North LOL 1053",
       "date": "2027-01-09",
@@ -545,23 +511,6 @@
         "latitude": 54.596391,
         "longitude": -5.9301829,
         "label": "Belfast"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96791",
-      "title": "Glarryford Young Farmers Club",
-      "date": "2027-01-09",
-      "startTime": "11:00",
-      "endTime": "14:00",
-      "location": "Glarryford",
-      "route": "Druinminning Road,Station Road,Springmount Road,Glenleslie Road,Skerry Road East,Old Cushendun Road,Altnahinch Road,Reservoir Road,Corkey Road,Carnamenagh Road,Lislaban Road,Dowgary Road,Springmount Road,Station Road,Druninminning Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96791",
-      "coordinates": {
-        "latitude": 54.9529347,
-        "longitude": -6.3580302,
-        "label": "Glarryford"
       }
     },
     {
@@ -582,6 +531,40 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96791",
+      "title": "Glarryford Young Farmers Club",
+      "date": "2027-01-09",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "location": "Glarryford",
+      "route": "Druinminning Road,Station Road,Springmount Road,Glenleslie Road,Skerry Road East,Old Cushendun Road,Altnahinch Road,Reservoir Road,Corkey Road,Carnamenagh Road,Lislaban Road,Dowgary Road,Springmount Road,Station Road,Druninminning Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96791",
+      "coordinates": {
+        "latitude": 54.9529347,
+        "longitude": -6.3580302,
+        "label": "Glarryford"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "title": "kilroot true blues",
+      "date": "2027-01-09",
+      "startTime": "14:30",
+      "endTime": "14:00",
+      "location": "Carrickfergus",
+      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "coordinates": {
+        "latitude": 54.7136165,
+        "longitude": -5.8073112,
+        "label": "Carrickfergus"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96911",
       "title": "Mosside Presbyterian church",
       "date": "2027-01-09",
@@ -596,6 +579,91 @@
         "latitude": 55.1541722,
         "longitude": -6.4083116,
         "label": "Mosside Garden"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96924",
+      "title": "Cairde Palestine",
+      "date": "2027-01-16",
+      "startTime": "12:00",
+      "endTime": "14:15",
+      "location": "Belfast",
+      "route": "Donegal Square North,Donegal Square East,Donegal Square South,Bedford Street,Clarance Street,Alfred Street,May Street,Victoria Street,Chichester Street",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96924",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96920",
+      "title": "Morris Harvey Cumann Crossmaglen",
+      "date": "2027-01-16",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "location": "Crossmaglen",
+      "route": "Flynns Cross,Largans Road,Coolderry Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96920",
+      "coordinates": {
+        "latitude": 54.077193,
+        "longitude": -6.607368,
+        "label": "Crossmaglen"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96925",
+      "title": "Loughbrickland District LOL No 10",
+      "date": "2027-01-16",
+      "startTime": "12:00",
+      "endTime": "14:00",
+      "location": "Loughbrickland",
+      "route": "Scarva Street Loughbrickland,Legananny Road,Old Mill Road,Bann Road,Bann Road,Fourtowns School Road,Rock Meeting Road,Greenan Road,Dublin Road,Scarva Street",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96925",
+      "coordinates": {
+        "latitude": 54.3161717,
+        "longitude": -6.304167,
+        "label": "Loughbrickland"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96921",
+      "title": "Morris Harvey Cumann Crossmaglen",
+      "date": "2027-01-17",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "location": "Crossmaglen",
+      "route": "Flynns Cross,Larkins Road,Coolderry Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96921",
+      "coordinates": {
+        "latitude": 54.077193,
+        "longitude": -6.607368,
+        "label": "Crossmaglen"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96922",
+      "title": "Roe Valley Cycling Club",
+      "date": "2027-01-17",
+      "startTime": "10:00",
+      "endTime": "13:30",
+      "location": "Limavady",
+      "route": "Limavady Football Club,Rathmore Road,Scriggan Road,Dowland Road,Aghanloo Road,Ballycarton Forest,Bishops Road,Grange Forest,Altikeeragh Road,Windyhill Road,Springwell Forest,Broad Road,Drumrammer Forest,Ringsend Road,Cam Forest,Ringsend Road,Terrydoo Road,Ballyavelin Road,Ednemore Road,Greystone Road,Broad Road,Rathmore Road,Limavady Football Club",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96922",
+      "coordinates": {
+        "latitude": 55.0504857,
+        "longitude": -6.9505134,
+        "label": "Limavady"
       }
     },
     {
@@ -701,6 +769,40 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96463",
+      "title": "Belfast City Council",
+      "date": "2027-03-17",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "location": "Belfast",
+      "route": "Chichester Street,Victoria Street,High Street,Castle Place,Donegall Place",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96463",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96773",
+      "title": "Cormeen Rising Sons of William Flute Band",
+      "date": "2027-03-17",
+      "startTime": "19:00",
+      "endTime": "22:45",
+      "location": "Armagh",
+      "route": "Mall East,College Street,Market Street,Scotch Street,Barrack Street,Gaol Square,Mall East",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96773",
+      "coordinates": {
+        "latitude": 54.3481977,
+        "longitude": -6.6540432,
+        "label": "Armagh"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96892",
       "title": "Newry, Mourne and Down District Council",
       "date": "2027-03-17",
@@ -741,7 +843,7 @@
       "startTime": "15:00",
       "endTime": "16:00",
       "location": "Derry",
-      "route": "Bishop Street Carpark,Bishop Street,Shipquay Street,Shipquay Place,Foyle Embankment,Harbour Square Roundabout,Great James Street,Strand Road,Strand Road Car Park",
+      "route": "Bishop Street Carpark,Bishop Street,The Diamond, Shipquay Street,Shipquay Place,Whittaker Street, Foyle Embankment,Harbour Square Roundabout,Great James Street,Strand Road,Strand Road Car Park",
       "returnRoute": "",
       "contentious": false,
       "link": "https://www.paradescommission.org/viewparade.aspx?id=96918",
@@ -766,40 +868,6 @@
         "latitude": 54.826115,
         "longitude": -7.4627993,
         "label": "Strabane"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96463",
-      "title": "Belfast City Council",
-      "date": "2027-03-17",
-      "startTime": "13:30",
-      "endTime": "15:00",
-      "location": "Belfast",
-      "route": "Chichester Street,Victoria Street,High Street,Castle Place,Donegall Place",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96463",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96773",
-      "title": "Cormeen Rising Sons of William Flute Band",
-      "date": "2027-03-17",
-      "startTime": "19:00",
-      "endTime": "22:45",
-      "location": "Armagh",
-      "route": "Mall East,College Street,Market Street,Scotch Street,Barrack Street,Gaol Square,Mall East",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96773",
-      "coordinates": {
-        "latitude": 54.3481977,
-        "longitude": -6.6540432,
-        "label": "Armagh"
       }
     },
     {
