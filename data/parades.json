@@ -1,74 +1,23 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-18T09:47:00+00:00",
+  "fetchedAt": "2026-12-19T09:21:50+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96784",
-      "title": "Ballyblack Presbyterian Church",
-      "date": "2026-12-19",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "location": "Newtownards",
-      "route": "Church Car Park,Ballyblack Road,Ballycastle Road,Mountstewart Road,Manse Road,Carrowdore Main Street,Abbey Road,Millisle Main Street,Moss Road,Ballyblack Road East,Movilla Road,Donaghadee Road,Zion Place,Frances Street,Castle Place,High Street,Mill Street,Gibsons Lane,Regent Street,Frances Street,Georges Street,New Road,Portaferry Road,Finlays Road,Ballyblack Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96784",
-      "coordinates": {
-        "latitude": 54.5933779,
-        "longitude": -5.6960935,
-        "label": "Newtownards"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96755",
-      "title": "Bryansford Parish Church",
-      "date": "2026-12-19",
-      "startTime": "14:00",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96851",
+      "title": "Charity tractor run for northern Ireland air ambulance",
+      "date": "2026-12-20",
+      "startTime": "13:00",
       "endTime": "14:00",
-      "location": "Bryansford",
-      "route": "Bryansford Parish Church,Bryansford Road,Ballyhafry Road,Castlewellan Road,Newcastle Main Street,Bryansford Road,Bryansford Parish Church",
+      "location": "Derrymacash",
+      "route": "Kanes Bar, Ballinary Raod,Along Palms,Charlestown Road,Derrytrasna Crossroads,Derrytrasna Lane towards Ardmore,Main Derrytrasna Road,Wolfe Island,Derrymacash,Kilvergan,Carn,Charlestown Raod,Ballinery Road,Kanes Bar",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96755",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96851",
       "coordinates": {
-        "latitude": 54.229121,
-        "longitude": -5.9345276,
-        "label": "Bryansford"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96871",
-      "title": "seaforde working vintage club ltd",
-      "date": "2026-12-19",
-      "startTime": "17:15",
-      "endTime": "17:15",
-      "location": "Seaforde",
-      "route": "Seaforde Road,Newcastle Road,Main Street Clough,Dundrum Road,Belfast Road,Main Street Dundrum,Dundrum Road Newcastle,Main Street Newcastle/Central Promenade,Bryansford Road Newcastle,Shimna Road,Dundrum Road,Main Street Dundrum,Belfast Road,Mountpanther Farm Park BT30 8SJ",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96871",
-      "coordinates": {
-        "latitude": 54.3071475,
-        "longitude": -5.8414557,
-        "label": "Seaforde"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96534",
-      "title": "Fermanagh Scouts/ScoutsNI",
-      "date": "2026-12-19",
-      "startTime": "16:20",
-      "endTime": "16:30",
-      "location": "Enniskillen",
-      "route": "St Michael's Church - Darling Street Enniskillen,St Macartan's Cathedral - Church Street Enniskillen",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96534",
-      "coordinates": {
-        "latitude": 54.3448171,
-        "longitude": -7.638907,
-        "label": "Enniskillen"
+        "latitude": 54.4796875,
+        "longitude": -6.4031417,
+        "label": "Derrymacash"
       }
     },
     {
@@ -86,23 +35,6 @@
         "latitude": 54.596391,
         "longitude": -5.9301829,
         "label": "Belfast"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96851",
-      "title": "Charity tractor run for northern Ireland air ambulance",
-      "date": "2026-12-20",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "location": "Derrymacash",
-      "route": "Kanes Bar, Ballinary Raod,Along Palms,Charlestown Road,Derrytrasna Crossroads,Derrytrasna Lane towards Ardmore,Main Derrytrasna Road,Wolfe Island,Derrymacash,Kilvergan,Carn,Charlestown Raod,Ballinery Road,Kanes Bar",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96851",
-      "coordinates": {
-        "latitude": 54.4796875,
-        "longitude": -6.4031417,
-        "label": "Derrymacash"
       }
     },
     {
@@ -140,6 +72,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96912",
+      "title": "South Tyrone Hunt Club",
+      "date": "2026-12-26",
+      "startTime": "12:00",
+      "endTime": "13:30",
+      "location": "Moy",
+      "route": "Killyman Road Moy",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96912",
+      "coordinates": {
+        "latitude": 54.4467386,
+        "longitude": -6.6911155,
+        "label": "Moy"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96898",
       "title": "North West Fermanagh Vintage Club",
       "date": "2026-12-26",
@@ -171,23 +120,6 @@
         "latitude": 54.3448171,
         "longitude": -7.638907,
         "label": "Enniskillen"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96912",
-      "title": "South Tyrone Hunt Club",
-      "date": "2026-12-26",
-      "startTime": "12:00",
-      "endTime": "13:30",
-      "location": "Moy",
-      "route": "Killyman Road Moy",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96912",
-      "coordinates": {
-        "latitude": 54.4467386,
-        "longitude": -6.6911155,
-        "label": "Moy"
       }
     },
     {
@@ -361,20 +293,37 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96899",
-      "title": "Sinn Fein Fermanagh",
-      "date": "2027-01-01",
-      "startTime": "14:30",
-      "endTime": "16:00",
-      "location": "Enniskillen",
-      "route": "Altawark Road,Eshnadarragh Road,Coonen Road",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96926",
+      "title": "Ireland-Palestine Solidarity Campaign",
+      "date": "2026-12-31",
+      "startTime": "12:15",
+      "endTime": "14:00",
+      "location": "Belfast",
+      "route": "Donegall Street,Royal Avenue,Donegall Place,Donegall Square North,Chichester Street,Erskine House",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96899",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96926",
       "coordinates": {
-        "latitude": 54.3448171,
-        "longitude": -7.638907,
-        "label": "Enniskillen"
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96903",
+      "title": "Markethill District LOL No. 10",
+      "date": "2027-01-01",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "location": "Markethill",
+      "route": "Masonic Hall,Main Street,The Square",
+      "returnRoute": "The Square Markethill,Newry Street,Newry Street,Main Street,Masonic Hall",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96903",
+      "coordinates": {
+        "latitude": 54.2968976,
+        "longitude": -6.5209906,
+        "label": "Markethill"
       }
     },
     {
@@ -429,20 +378,20 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96903",
-      "title": "Markethill District LOL No. 10",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96899",
+      "title": "Sinn Fein Fermanagh",
       "date": "2027-01-01",
-      "startTime": "18:30",
-      "endTime": "19:00",
-      "location": "Markethill",
-      "route": "Masonic Hall,Main Street,The Square",
-      "returnRoute": "The Square Markethill,Newry Street,Newry Street,Main Street,Masonic Hall",
+      "startTime": "14:30",
+      "endTime": "16:00",
+      "location": "Enniskillen",
+      "route": "Altawark Road,Eshnadarragh Road,Coonen Road",
+      "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96903",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96899",
       "coordinates": {
-        "latitude": 54.2968976,
-        "longitude": -6.5209906,
-        "label": "Markethill"
+        "latitude": 54.3448171,
+        "longitude": -7.638907,
+        "label": "Enniskillen"
       }
     },
     {
@@ -497,6 +446,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "title": "kilroot true blues",
+      "date": "2027-01-09",
+      "startTime": "14:30",
+      "endTime": "14:00",
+      "location": "Carrickfergus",
+      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "coordinates": {
+        "latitude": 54.7136165,
+        "longitude": -5.8073112,
+        "label": "Carrickfergus"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
       "title": "Star of the North LOL 1053",
       "date": "2027-01-09",
@@ -545,23 +511,6 @@
         "latitude": 54.9529347,
         "longitude": -6.3580302,
         "label": "Glarryford"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "title": "kilroot true blues",
-      "date": "2027-01-09",
-      "startTime": "14:30",
-      "endTime": "14:00",
-      "location": "Carrickfergus",
-      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "coordinates": {
-        "latitude": 54.7136165,
-        "longitude": -5.8073112,
-        "label": "Carrickfergus"
       }
     },
     {
