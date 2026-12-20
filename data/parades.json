@@ -1,42 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-19T09:21:50+00:00",
+  "fetchedAt": "2026-12-20T09:30:07+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96851",
-      "title": "Charity tractor run for northern Ireland air ambulance",
-      "date": "2026-12-20",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "location": "Derrymacash",
-      "route": "Kanes Bar, Ballinary Raod,Along Palms,Charlestown Road,Derrytrasna Crossroads,Derrytrasna Lane towards Ardmore,Main Derrytrasna Road,Wolfe Island,Derrymacash,Kilvergan,Carn,Charlestown Raod,Ballinery Road,Kanes Bar",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96851",
-      "coordinates": {
-        "latitude": 54.4796875,
-        "longitude": -6.4031417,
-        "label": "Derrymacash"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96890",
-      "title": "Beechmount Residents Collective",
-      "date": "2026-12-20",
-      "startTime": "16:15",
-      "endTime": "18:00",
-      "location": "Belfast",
-      "route": "Beechmount Avenue,Beechmount Pass,Beechmount Grove",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96890",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96881",
       "title": "lisburn fusiliers FB",
