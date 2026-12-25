@@ -1,25 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-24T10:35:17+00:00",
+  "fetchedAt": "2026-12-25T10:43:53+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96927",
-      "title": "No Organisation Specified",
-      "date": "2026-12-25",
-      "startTime": "18:15",
-      "endTime": "19:30",
-      "location": "Belfast",
-      "route": "Station Street,Queens Bridge,High Street,North Street,Royal Avenue,Donegall Pl,Chichester St,Arthur Str,Corn Market,Lombard St,Rosemary Str,Bank Square,Berry Street,King Street,College Square east,Wellington Pl,Chister St,Victoria St,Queens Square,The Big Fish",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96927",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96912",
       "title": "South Tyrone Hunt Club",
