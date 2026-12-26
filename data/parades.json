@@ -1,110 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-25T10:43:53+00:00",
+  "fetchedAt": "2026-12-26T10:13:20+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96912",
-      "title": "South Tyrone Hunt Club",
-      "date": "2026-12-26",
-      "startTime": "12:00",
-      "endTime": "13:30",
-      "location": "Moy",
-      "route": "Killyman Road Moy",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96912",
-      "coordinates": {
-        "latitude": 54.4467386,
-        "longitude": -6.6911155,
-        "label": "Moy"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96898",
-      "title": "North West Fermanagh Vintage Club",
-      "date": "2026-12-26",
-      "startTime": "10:30",
-      "endTime": "13:30",
-      "location": "Kesh",
-      "route": "Ardress Road (Church Car Park),Ardvarney Road,.Carn Road,Slievebane Road,Ardvarney Road,Kesh Road  A35,Manoo Road,Ardress Road,Ardress Road (Church Car Park)",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96898",
-      "coordinates": {
-        "latitude": 54.5233599,
-        "longitude": -7.7225138,
-        "label": "Kesh"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96620",
-      "title": "Fermanah Harriers Hunt Club",
-      "date": "2026-12-26",
-      "startTime": "12:00",
-      "endTime": "17:00",
-      "location": "Enniskillen",
-      "route": "Derrycharra Link Road Enniskillen,Wellington Road,Belmore Street,Eastbridge Street,Townhall Street,Church Street,Darling Street,Anne Street/West Bridge,The Brook,Shore Road,Lands at Magheradunbar - Shore Road Enniskillen",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96620",
-      "coordinates": {
-        "latitude": 54.3448171,
-        "longitude": -7.638907,
-        "label": "Enniskillen"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96869",
-      "title": "Tynan and Armagh Hunt",
-      "date": "2026-12-26",
-      "startTime": "12:30",
-      "endTime": "17:00",
-      "location": "Killylea",
-      "route": "Lisagally Road (Zweckers Yard),Fellowshall Road,Killylea Road,Kennedies Road,College Hall Lane,Tynan Village,Derryhaw Road,Fellowshall Road,Canavapole Road,Fellowshall Road,Drum Lane,Lisagally Road (Zweckers Yard)",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96869",
-      "coordinates": {
-        "latitude": 54.3479274,
-        "longitude": -6.7758394,
-        "label": "Killylea"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96867",
-      "title": "WILLIAM WRIGHT TRUCK & TRACTOR RUN",
-      "date": "2026-12-27",
-      "startTime": "12:00",
-      "endTime": "14:30",
-      "location": "Cookstown",
-      "route": "Old Coagh Road, Littlebridge Road, Drummullan,Moneyhaw Road, Duel Carriageway,Cookstown Main Street, Dungannon Roundabout,A29, Cement Works on Annagh Road,Cement Works on Sandholes Road, Dungannon,Roundabout, Main Street",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96867",
-      "coordinates": {
-        "latitude": 54.6436734,
-        "longitude": -6.7416008,
-        "label": "Cookstown"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "title": "Cranagh Hall Committee",
-      "date": "2026-12-27",
-      "startTime": "12:30",
-      "endTime": "13:00",
-      "location": "Cranagh",
-      "route": "Cranagh Hall,Glenelly Road",
-      "returnRoute": "Glenelly Road,Cranagh Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "coordinates": {
-        "latitude": 55.2173922,
-        "longitude": -6.1463841,
-        "label": "Lough na Cranagh"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96873",
       "title": "Janet Leighton on behalf of Leukaemia Research NI",
@@ -140,37 +38,54 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "title": "Mourne Vintage Club",
-      "date": "2026-12-28",
-      "startTime": "11:00",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
+      "title": "Cranagh Hall Committee",
+      "date": "2026-12-27",
+      "startTime": "12:30",
       "endTime": "13:00",
-      "location": "Annalong",
-      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
-      "returnRoute": "",
+      "location": "Cranagh",
+      "route": "Cranagh Hall,Glenelly Road",
+      "returnRoute": "Glenelly Road,Cranagh Hall",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
       "coordinates": {
-        "latitude": 54.1075749,
-        "longitude": -5.8972213,
-        "label": "Annalong"
+        "latitude": 55.2173922,
+        "longitude": -6.1463841,
+        "label": "Lough na Cranagh"
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96432",
-      "title": "Sports Academy George/North Coast Leisure",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Portrush",
-      "route": "East Strand Beach Portrush,Royal Court Hotel,Royal Portrush Golf Club,Causeway Street Watersports Centre.,Ramore Head,Ramore Head,Portrush Promenade,East Strand Beach Portrush",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96867",
+      "title": "WILLIAM WRIGHT TRUCK & TRACTOR RUN",
+      "date": "2026-12-27",
+      "startTime": "12:00",
+      "endTime": "14:30",
+      "location": "Cookstown",
+      "route": "Old Coagh Road, Littlebridge Road, Drummullan,Moneyhaw Road, Duel Carriageway,Cookstown Main Street, Dungannon Roundabout,A29, Cement Works on Annagh Road,Cement Works on Sandholes Road, Dungannon,Roundabout, Main Street",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96432",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96867",
       "coordinates": {
-        "latitude": 55.2045078,
-        "longitude": -6.6528595,
-        "label": "Portrush"
+        "latitude": 54.6436734,
+        "longitude": -6.7416008,
+        "label": "Cookstown"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96853",
+      "title": "Ballylone Tractor Run",
+      "date": "2026-12-28",
+      "startTime": "12:15",
+      "endTime": "14:00",
+      "location": "Ballynahinch",
+      "route": "Moss Road,Ballylone Road,Creevyargon Road,Drumgiven Road,Cahard Road,Peartree Road,Ballylone Road,Hall Road,Moss Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96853",
+      "coordinates": {
+        "latitude": 54.4026038,
+        "longitude": -5.8960151,
+        "label": "Ballynahinch"
       }
     },
     {
@@ -191,20 +106,37 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96853",
-      "title": "Ballylone Tractor Run",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96432",
+      "title": "Sports Academy George/North Coast Leisure",
       "date": "2026-12-28",
-      "startTime": "12:15",
-      "endTime": "14:00",
-      "location": "Ballynahinch",
-      "route": "Moss Road,Ballylone Road,Creevyargon Road,Drumgiven Road,Cahard Road,Peartree Road,Ballylone Road,Hall Road,Moss Road",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Portrush",
+      "route": "East Strand Beach Portrush,Royal Court Hotel,Royal Portrush Golf Club,Causeway Street Watersports Centre.,Ramore Head,Ramore Head,Portrush Promenade,East Strand Beach Portrush",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96853",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96432",
       "coordinates": {
-        "latitude": 54.4026038,
-        "longitude": -5.8960151,
-        "label": "Ballynahinch"
+        "latitude": 55.2045078,
+        "longitude": -6.6528595,
+        "label": "Portrush"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "title": "Mourne Vintage Club",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Annalong",
+      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "coordinates": {
+        "latitude": 54.1075749,
+        "longitude": -5.8972213,
+        "label": "Annalong"
       }
     },
     {
@@ -922,23 +854,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96483",
-      "title": "Threshold Sports",
-      "date": "2027-06-19",
-      "startTime": "06:15",
-      "endTime": "22:00",
-      "location": "Ballintoy",
-      "route": "Larrybane Quarry Ballintoy,Harbour Road,Whitepark Road,Portbradden Road,Dunseverick Road (off road coastal path),Ballaghmore Road,Dunluce Road,Main Street Bushmills,Dunluce Road (off road),Sand Dune Terrace,Causeway Street (off road),Dunluce Avenue,Crocknamack Road,Portstewart Road (off road),Blackrock Road,Portstewart Road (off road),Kinora Terrace Portstewart,Atlantic Circle,The Promenade,Coleraine Road,Portstewart Road,Ulster University Coleraine",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96483",
-      "coordinates": {
-        "latitude": 55.2367811,
-        "longitude": -6.3593257,
-        "label": "Ballintoy"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96445",
       "title": "Carrickfergus & District Senior Gateway Club",
       "date": "2027-06-19",
@@ -953,6 +868,23 @@
         "latitude": 54.7136165,
         "longitude": -5.8073112,
         "label": "Carrickfergus"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96483",
+      "title": "Threshold Sports",
+      "date": "2027-06-19",
+      "startTime": "06:15",
+      "endTime": "22:00",
+      "location": "Ballintoy",
+      "route": "Larrybane Quarry Ballintoy,Harbour Road,Whitepark Road,Portbradden Road,Dunseverick Road (off road coastal path),Ballaghmore Road,Dunluce Road,Main Street Bushmills,Dunluce Road (off road),Sand Dune Terrace,Causeway Street (off road),Dunluce Avenue,Crocknamack Road,Portstewart Road (off road),Blackrock Road,Portstewart Road (off road),Kinora Terrace Portstewart,Atlantic Circle,The Promenade,Coleraine Road,Portstewart Road,Ulster University Coleraine",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96483",
+      "coordinates": {
+        "latitude": 55.2367811,
+        "longitude": -6.3593257,
+        "label": "Ballintoy"
       }
     },
     {
