@@ -1,74 +1,40 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-26T10:13:20+00:00",
+  "fetchedAt": "2026-12-27T10:27:20+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96873",
-      "title": "Janet Leighton on behalf of Leukaemia Research NI",
-      "date": "2026-12-27",
-      "startTime": "13:00",
-      "endTime": "14:45",
-      "location": "Portrush",
-      "route": "Portrush Harbour,Ramore Avenue,Ramore Head footpath,Ramore Avenue,Bath Street,Arcadia,East Strand,White Rocks,East Strand,Arcadia,Bath Street,Ramore Avenue,Ramore Street,Portrush Harbour",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "title": "Mourne Vintage Club",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Annalong",
+      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96873",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
+      "coordinates": {
+        "latitude": 54.1075749,
+        "longitude": -5.8972213,
+        "label": "Annalong"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96432",
+      "title": "Sports Academy George/North Coast Leisure",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Portrush",
+      "route": "East Strand Beach Portrush,Royal Court Hotel,Royal Portrush Golf Club,Causeway Street Watersports Centre.,Ramore Head,Ramore Head,Portrush Promenade,East Strand Beach Portrush",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96432",
       "coordinates": {
         "latitude": 55.2045078,
         "longitude": -6.6528595,
         "label": "Portrush"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96878",
-      "title": "Ballela GAC",
-      "date": "2026-12-27",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "location": "Katesbridge",
-      "route": "Ballela Road,Lough Road,Glen Road,Kilknamurry Road,Shanrod Road,Ballela Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96878",
-      "coordinates": {
-        "latitude": 54.3027363,
-        "longitude": -6.1420802,
-        "label": "Katesbridge"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "title": "Cranagh Hall Committee",
-      "date": "2026-12-27",
-      "startTime": "12:30",
-      "endTime": "13:00",
-      "location": "Cranagh",
-      "route": "Cranagh Hall,Glenelly Road",
-      "returnRoute": "Glenelly Road,Cranagh Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96832",
-      "coordinates": {
-        "latitude": 55.2173922,
-        "longitude": -6.1463841,
-        "label": "Lough na Cranagh"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96867",
-      "title": "WILLIAM WRIGHT TRUCK & TRACTOR RUN",
-      "date": "2026-12-27",
-      "startTime": "12:00",
-      "endTime": "14:30",
-      "location": "Cookstown",
-      "route": "Old Coagh Road, Littlebridge Road, Drummullan,Moneyhaw Road, Duel Carriageway,Cookstown Main Street, Dungannon Roundabout,A29, Cement Works on Annagh Road,Cement Works on Sandholes Road, Dungannon,Roundabout, Main Street",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96867",
-      "coordinates": {
-        "latitude": 54.6436734,
-        "longitude": -6.7416008,
-        "label": "Cookstown"
       }
     },
     {
@@ -103,40 +69,6 @@
         "latitude": 54.3784847,
         "longitude": -7.3153578,
         "label": "Fivemiletown"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96432",
-      "title": "Sports Academy George/North Coast Leisure",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Portrush",
-      "route": "East Strand Beach Portrush,Royal Court Hotel,Royal Portrush Golf Club,Causeway Street Watersports Centre.,Ramore Head,Ramore Head,Portrush Promenade,East Strand Beach Portrush",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96432",
-      "coordinates": {
-        "latitude": 55.2045078,
-        "longitude": -6.6528595,
-        "label": "Portrush"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "title": "Mourne Vintage Club",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Annalong",
-      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "coordinates": {
-        "latitude": 54.1075749,
-        "longitude": -5.8972213,
-        "label": "Annalong"
       }
     },
     {
@@ -327,23 +259,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
-      "title": "Star of the North LOL 1053",
-      "date": "2027-01-09",
-      "startTime": "15:30",
-      "endTime": "16:30",
-      "location": "Belfast",
-      "route": "Beacon Chuch Hall,North Road,Kikliston Park,Holland Drive,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Earlswood Road,Kincora Acenuve,Eastleigh Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96631",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96906",
       "title": "Rathfriland Young Farmers",
       "date": "2027-01-09",
@@ -375,6 +290,23 @@
         "latitude": 54.9529347,
         "longitude": -6.3580302,
         "label": "Glarryford"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
+      "title": "Star of the North LOL 1053",
+      "date": "2027-01-09",
+      "startTime": "15:30",
+      "endTime": "16:30",
+      "location": "Belfast",
+      "route": "Beacon Chuch Hall,North Road,Kikliston Park,Holland Drive,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Earlswood Road,Kincora Acenuve,Eastleigh Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96631",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
       }
     },
     {
@@ -582,23 +514,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96463",
-      "title": "Belfast City Council",
-      "date": "2027-03-17",
-      "startTime": "13:30",
-      "endTime": "15:00",
-      "location": "Belfast",
-      "route": "Chichester Street,Victoria Street,High Street,Castle Place,Donegall Place",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96463",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96773",
       "title": "Cormeen Rising Sons of William Flute Band",
       "date": "2027-03-17",
@@ -613,6 +528,23 @@
         "latitude": 54.3481977,
         "longitude": -6.6540432,
         "label": "Armagh"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96463",
+      "title": "Belfast City Council",
+      "date": "2027-03-17",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "location": "Belfast",
+      "route": "Chichester Street,Victoria Street,High Street,Castle Place,Donegall Place",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96463",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
       }
     },
     {
