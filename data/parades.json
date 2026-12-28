@@ -1,76 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-27T10:27:20+00:00",
+  "fetchedAt": "2026-12-28T11:45:46+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "title": "Mourne Vintage Club",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Annalong",
-      "route": "Marine Park Annalong,A2 Kilkeel Road,Moneydarragh Road,Oldtown Road,Head Road,Bracknagh East Road,Ballyveaghbeg Road,Ballyveamore Road,Longstone Road,Majors Hill,Newcastle Road,Marine Park Annalong",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96889",
-      "coordinates": {
-        "latitude": 54.1075749,
-        "longitude": -5.8972213,
-        "label": "Annalong"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96432",
-      "title": "Sports Academy George/North Coast Leisure",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "location": "Portrush",
-      "route": "East Strand Beach Portrush,Royal Court Hotel,Royal Portrush Golf Club,Causeway Street Watersports Centre.,Ramore Head,Ramore Head,Portrush Promenade,East Strand Beach Portrush",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96432",
-      "coordinates": {
-        "latitude": 55.2045078,
-        "longitude": -6.6528595,
-        "label": "Portrush"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96853",
-      "title": "Ballylone Tractor Run",
-      "date": "2026-12-28",
-      "startTime": "12:15",
-      "endTime": "14:00",
-      "location": "Ballynahinch",
-      "route": "Moss Road,Ballylone Road,Creevyargon Road,Drumgiven Road,Cahard Road,Peartree Road,Ballylone Road,Hall Road,Moss Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96853",
-      "coordinates": {
-        "latitude": 54.4026038,
-        "longitude": -5.8960151,
-        "label": "Ballynahinch"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96886",
-      "title": "St Mary's Primary School PTFA",
-      "date": "2026-12-28",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "location": "Fivemiletown",
-      "route": "Creevehill Road -  Fivemiletown,Belfast Road,Colebrooke Road,Fivemiletown,Clabby Road/B107,Clabby Roundabout onto Aghintain Road,Murley Cross,Murley Road,Main Street - Fivemiletown,Colebrooke Road,Belfast Road,Creevehill Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96886",
-      "coordinates": {
-        "latitude": 54.3784847,
-        "longitude": -7.3153578,
-        "label": "Fivemiletown"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96854",
       "title": "Irish National Teachers Organisation",
