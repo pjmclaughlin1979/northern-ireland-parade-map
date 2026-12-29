@@ -853,5 +853,10 @@
     "latitude": 54.077193,
     "longitude": -6.607368,
     "label": "Crossmaglen"
+  },
+  "Dundonald": {
+    "latitude": 54.5947412,
+    "longitude": -5.8105342,
+    "label": "Dundonald"
   }
 }
