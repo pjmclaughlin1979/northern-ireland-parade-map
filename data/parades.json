@@ -1,25 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-29T11:14:03+00:00",
+  "fetchedAt": "2026-12-30T10:53:43+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96928",
-      "title": "Comber Classic Car Club",
-      "date": "2026-12-30",
-      "startTime": "12:00",
-      "endTime": "12:00",
-      "location": "Newtownards",
-      "route": "Glasswater Road,Barnamaghery Road,Killyleagh Road,Station Road,Carsonstown Road,Ballygowan Road,Saintfield Road,Ravara Road,Ballyknockan Road,Lisdonnan Road,Comber Road,Hillsborough Road,Moneyreagh Road,Hillsborough Road,Ballystockart Road,Hillhead Road,Comber Road,Ballyrainey Road,Killynether Road,Scrabo Road,Scrabo Golf Club",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96928",
-      "coordinates": {
-        "latitude": 54.5933779,
-        "longitude": -5.6960935,
-        "label": "Newtownards"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96926",
       "title": "Ireland-Palestine Solidarity Campaign",
