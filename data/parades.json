@@ -1,93 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2026-12-31T11:11:26+00:00",
+  "fetchedAt": "2027-01-01T11:18:25+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96899",
-      "title": "Sinn Fein Fermanagh",
-      "date": "2027-01-01",
-      "startTime": "14:30",
-      "endTime": "16:00",
-      "location": "Enniskillen",
-      "route": "Altawark Road,Eshnadarragh Road,Coonen Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96899",
-      "coordinates": {
-        "latitude": 54.3448171,
-        "longitude": -7.638907,
-        "label": "Enniskillen"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96845",
-      "title": "Tynan and Armagh Hunt",
-      "date": "2027-01-01",
-      "startTime": "12:00",
-      "endTime": "15:30",
-      "location": "Richhill",
-      "route": "Corcreevy Road,Tirnascobe Road,Corcreevy Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96845",
-      "coordinates": {
-        "latitude": 54.3710151,
-        "longitude": -6.5487914,
-        "label": "Richhill"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96846",
-      "title": "Tynan and Armagh Hunt",
-      "date": "2027-01-01",
-      "startTime": "12:00",
-      "endTime": "15:30",
-      "location": "Richhill",
-      "route": "Corcreevy Road,Portadown Road,Mullinasilla Road,Mullabane Road,TIrnascobe Road,Corcreevy Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96846",
-      "coordinates": {
-        "latitude": 54.3710151,
-        "longitude": -6.5487914,
-        "label": "Richhill"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96895",
-      "title": "Dungiven Presbyterian",
-      "date": "2027-01-01",
-      "startTime": "10:30",
-      "endTime": "11:30",
-      "location": "Dungiven",
-      "route": "Church Station Hall Dungiven,Main Street Dungiven A6,Legavallon Road,Gelvin Road,Peter's Road,Legavallon Road,Drumsurn Road,Gortnagross Road,Gelvin Road,Derryork Road,Ballyquin Road,Church Station Main Street Dungiven",
-      "returnRoute": "Ballyquin Road,Main Street Dungiven",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96895",
-      "coordinates": {
-        "latitude": 54.9266409,
-        "longitude": -6.9236545,
-        "label": "Dungiven"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96903",
-      "title": "Markethill District LOL No. 10",
-      "date": "2027-01-01",
-      "startTime": "18:30",
-      "endTime": "19:00",
-      "location": "Markethill",
-      "route": "Masonic Hall,Main Street,The Square",
-      "returnRoute": "The Square Markethill,Newry Street,Newry Street,Main Street,Masonic Hall",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96903",
-      "coordinates": {
-        "latitude": 54.2968976,
-        "longitude": -6.5209906,
-        "label": "Markethill"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96923",
       "title": "Ulster Defence Union",
@@ -174,57 +89,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96911",
-      "title": "Mosside Presbyterian church",
-      "date": "2027-01-09",
-      "startTime": "12:00",
-      "endTime": "12:00",
-      "location": "Mosside",
-      "route": "Moycraig Road,Mosside,Whitepark Road,Bushmills",
-      "returnRoute": "Derrykeighan,Moyarget Road,Mosside",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96911",
-      "coordinates": {
-        "latitude": 55.1541722,
-        "longitude": -6.4083116,
-        "label": "Mosside Garden"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96906",
-      "title": "Rathfriland Young Farmers",
-      "date": "2027-01-09",
-      "startTime": "12:00",
-      "endTime": "15:00",
-      "location": "Rathfriland",
-      "route": "Island Bog Road,Banbridge Road,Lissize Road,Ballinsaskeagh Road,Tullyquilly Road,Longstone Hill Road,Newry Road,Lurgancahone Road,Drumlough Road,Drumlough School Road,Cross Road,Hilltown Road,Castlewellan Road,Drumdreenagh Road,Tirkelly Road,Ballyroney Road,Island Bog Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96906",
-      "coordinates": {
-        "latitude": 54.2381785,
-        "longitude": -6.1603136,
-        "label": "Rathfriland"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
-      "title": "Star of the North LOL 1053",
-      "date": "2027-01-09",
-      "startTime": "15:30",
-      "endTime": "16:30",
-      "location": "Belfast",
-      "route": "Beacon Chuch Hall,North Road,Kikliston Park,Holland Drive,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Earlswood Road,Kincora Acenuve,Eastleigh Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96631",
-      "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96929",
       "title": "Apprentice Boys of Derry Browning Club Dundonald Branch",
       "date": "2027-01-09",
@@ -259,6 +123,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96911",
+      "title": "Mosside Presbyterian church",
+      "date": "2027-01-09",
+      "startTime": "12:00",
+      "endTime": "12:00",
+      "location": "Mosside",
+      "route": "Moycraig Road,Mosside,Whitepark Road,Bushmills",
+      "returnRoute": "Derrykeighan,Moyarget Road,Mosside",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96911",
+      "coordinates": {
+        "latitude": 55.1541722,
+        "longitude": -6.4083116,
+        "label": "Mosside Garden"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96791",
       "title": "Glarryford Young Farmers Club",
       "date": "2027-01-09",
@@ -273,6 +154,40 @@
         "latitude": 54.9529347,
         "longitude": -6.3580302,
         "label": "Glarryford"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96906",
+      "title": "Rathfriland Young Farmers",
+      "date": "2027-01-09",
+      "startTime": "12:00",
+      "endTime": "15:00",
+      "location": "Rathfriland",
+      "route": "Island Bog Road,Banbridge Road,Lissize Road,Ballinsaskeagh Road,Tullyquilly Road,Longstone Hill Road,Newry Road,Lurgancahone Road,Drumlough Road,Drumlough School Road,Cross Road,Hilltown Road,Castlewellan Road,Drumdreenagh Road,Tirkelly Road,Ballyroney Road,Island Bog Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96906",
+      "coordinates": {
+        "latitude": 54.2381785,
+        "longitude": -6.1603136,
+        "label": "Rathfriland"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
+      "title": "Star of the North LOL 1053",
+      "date": "2027-01-09",
+      "startTime": "15:30",
+      "endTime": "16:30",
+      "location": "Belfast",
+      "route": "Beacon Chuch Hall,North Road,Kikliston Park,Holland Drive,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Earlswood Road,Kincora Acenuve,Eastleigh Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96631",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
       }
     },
     {
@@ -412,23 +327,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96917",
-      "title": "Curragh Young Farmers Club",
-      "date": "2027-01-30",
-      "startTime": "12:00",
-      "endTime": "15:00",
-      "location": "Maghera",
-      "route": "Curragh Orange Hall,Crew Road,Station Road,Church Street,Carricknakielt Road,Hillhead Road,Moyola Road,Main Street,Magherafelt Road,Castledawson Road,Church Street,Broad Street,Rainey Street,Tobermore Rod,Grange Road,Magherafelt Road,Maghera Road,Hall Street,Main Street,Station Road,Crew Road,Curragh Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96917",
-      "coordinates": {
-        "latitude": 54.8448023,
-        "longitude": -6.6718648,
-        "label": "Maghera"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96908",
       "title": "Cross and Passion College Ballycastle",
       "date": "2027-01-30",
@@ -443,6 +341,23 @@
         "latitude": 55.1313382,
         "longitude": -6.326702,
         "label": "Armoy"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96917",
+      "title": "Curragh Young Farmers Club",
+      "date": "2027-01-30",
+      "startTime": "12:00",
+      "endTime": "15:00",
+      "location": "Maghera",
+      "route": "Curragh Orange Hall,Crew Road,Station Road,Church Street,Carricknakielt Road,Hillhead Road,Moyola Road,Main Street,Magherafelt Road,Castledawson Road,Church Street,Broad Street,Rainey Street,Tobermore Rod,Grange Road,Magherafelt Road,Maghera Road,Hall Street,Main Street,Station Road,Crew Road,Curragh Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96917",
+      "coordinates": {
+        "latitude": 54.8448023,
+        "longitude": -6.6718648,
+        "label": "Maghera"
       }
     },
     {
@@ -531,23 +446,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96773",
-      "title": "Cormeen Rising Sons of William Flute Band",
-      "date": "2027-03-17",
-      "startTime": "19:00",
-      "endTime": "22:45",
-      "location": "Armagh",
-      "route": "Mall East,College Street,Market Street,Scotch Street,Barrack Street,Gaol Square,Mall East",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96773",
-      "coordinates": {
-        "latitude": 54.3481977,
-        "longitude": -6.6540432,
-        "label": "Armagh"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96463",
       "title": "Belfast City Council",
       "date": "2027-03-17",
@@ -562,6 +460,23 @@
         "latitude": 54.596391,
         "longitude": -5.9301829,
         "label": "Belfast"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96773",
+      "title": "Cormeen Rising Sons of William Flute Band",
+      "date": "2027-03-17",
+      "startTime": "19:00",
+      "endTime": "22:45",
+      "location": "Armagh",
+      "route": "Mall East,College Street,Market Street,Scotch Street,Barrack Street,Gaol Square,Mall East",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96773",
+      "coordinates": {
+        "latitude": 54.3481977,
+        "longitude": -6.6540432,
+        "label": "Armagh"
       }
     },
     {
@@ -939,23 +854,6 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96473",
-      "title": "Skeogh LOL 861",
-      "date": "2027-07-12",
-      "startTime": "08:45",
-      "endTime": "10:00",
-      "location": "Dromore",
-      "route": "Skeogh Orange Hall,Diamond Road - Dromore,Junction with Skeagh Road,(Disperse and reassemble at McGrehan's Carpark),Meeting Street (calling in at Mountvale PNH),Bridge Street (against traffic),Market Square,Princes Street,Hillsborough Road (turn at Orange Hall),Princes Street,Market Square,Church Street,Banbridge Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96473",
-      "coordinates": {
-        "latitude": 54.5128552,
-        "longitude": -7.4576175,
-        "label": "Dromore"
-      }
-    },
-    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96386",
       "title": "Pride Of The Park Flute Band",
       "date": "2027-07-12",
@@ -970,6 +868,23 @@
         "latitude": 55.1313382,
         "longitude": -6.326702,
         "label": "Armoy"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96473",
+      "title": "Skeogh LOL 861",
+      "date": "2027-07-12",
+      "startTime": "08:45",
+      "endTime": "10:00",
+      "location": "Dromore",
+      "route": "Skeogh Orange Hall,Diamond Road - Dromore,Junction with Skeagh Road,(Disperse and reassemble at McGrehan's Carpark),Meeting Street (calling in at Mountvale PNH),Bridge Street (against traffic),Market Square,Princes Street,Hillsborough Road (turn at Orange Hall),Princes Street,Market Square,Church Street,Banbridge Road",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96473",
+      "coordinates": {
+        "latitude": 54.5128552,
+        "longitude": -7.4576175,
+        "label": "Dromore"
       }
     },
     {
