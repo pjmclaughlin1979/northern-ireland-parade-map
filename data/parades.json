@@ -1,59 +1,8 @@
 {
   "source": "https://www.paradescommission.org/Home.aspx?rss=UpcomingParades",
-  "fetchedAt": "2027-01-01T11:18:25+00:00",
+  "fetchedAt": "2027-01-02T10:32:01+00:00",
   "feedPublishedAt": "2027-11-27T00:00:00+00:00",
   "parades": [
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96923",
-      "title": "Ulster Defence Union",
-      "date": "2027-01-02",
-      "startTime": "19:00",
-      "endTime": "19:45",
-      "location": "Coleraine",
-      "route": "Junction of Tullyarton Road/Lisnablagh Road,Tullyarton Road,Carpark at shops on Ballycastle Road.",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96923",
-      "coordinates": {
-        "latitude": 55.1315912,
-        "longitude": -6.671861,
-        "label": "Coleraine"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96916",
-      "title": "Kilcronaghan Parish Church",
-      "date": "2027-01-02",
-      "startTime": "11:00",
-      "endTime": "12:00",
-      "location": "Tobermore",
-      "route": "Kilcronaghan Church Tobermore,Tobermore Main Street,Magherafelt Road,Rainey School,Desertmartin,Draperstown,Roundabout,Tobermore,Main Street,Turn at SB's Old Garage,Tobermore Main Street,Church Car Park",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96916",
-      "coordinates": {
-        "latitude": 54.8119443,
-        "longitude": -6.7076173,
-        "label": "Tobermore"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96479",
-      "title": "Livingstone Family",
-      "date": "2027-01-02",
-      "startTime": "12:00",
-      "endTime": "17:00",
-      "location": "Armagh",
-      "route": "ABP Business Park,Hamilstonsbawn Road A51,Stockinghams Hill,Edenavey's Road,Markethill Road,Mullaghbrack Road,Hamiltonbawn,At staggered crossroads (turn right and immediately left onto Annaragh Road),Richhill,Newline Road,Irish Street,Main Street,Corcreevy Road,A3 Portadown Road towards Armagh,At Roadabout turn left onto Drumadd Road,Victoria Street,Barrick Hill,ABP on the Hamiltonsbawn Road",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96479",
-      "coordinates": {
-        "latitude": 54.3481977,
-        "longitude": -6.6540432,
-        "label": "Armagh"
-      }
-    },
     {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96878",
       "title": "Ballela GAC",
@@ -86,40 +35,6 @@
         "latitude": 54.5968341,
         "longitude": -5.9365844,
         "label": "Royal Belfast Academical Institution"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96929",
-      "title": "Apprentice Boys of Derry Browning Club Dundonald Branch",
-      "date": "2027-01-09",
-      "startTime": "14:30",
-      "endTime": "15:45",
-      "location": "Dundonald",
-      "route": "Dundonald Orange Hall Comber Road,Limetree Nursing Home Comber Road,Comber Road,Grand Prix Park,Moatview Park,Eastlink Road,Comber Road,Orange Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96929",
-      "coordinates": {
-        "latitude": 54.5947412,
-        "longitude": -5.8105342,
-        "label": "Dundonald"
-      }
-    },
-    {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "title": "kilroot true blues",
-      "date": "2027-01-09",
-      "startTime": "14:30",
-      "endTime": "14:00",
-      "location": "Carrickfergus",
-      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
-      "returnRoute": "",
-      "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
-      "coordinates": {
-        "latitude": 54.7136165,
-        "longitude": -5.8073112,
-        "label": "Carrickfergus"
       }
     },
     {
@@ -157,6 +72,23 @@
       }
     },
     {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
+      "title": "Star of the North LOL 1053",
+      "date": "2027-01-09",
+      "startTime": "15:30",
+      "endTime": "16:30",
+      "location": "Belfast",
+      "route": "Beacon Chuch Hall,North Road,Kikliston Park,Holland Drive,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Earlswood Road,Kincora Acenuve,Eastleigh Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96631",
+      "coordinates": {
+        "latitude": 54.596391,
+        "longitude": -5.9301829,
+        "label": "Belfast"
+      }
+    },
+    {
       "id": "https://www.paradescommission.org/viewparade.aspx?id=96906",
       "title": "Rathfriland Young Farmers",
       "date": "2027-01-09",
@@ -174,20 +106,37 @@
       }
     },
     {
-      "id": "https://www.paradescommission.org/viewparade.aspx?id=96631",
-      "title": "Star of the North LOL 1053",
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96929",
+      "title": "Apprentice Boys of Derry Browning Club Dundonald Branch",
       "date": "2027-01-09",
-      "startTime": "15:30",
-      "endTime": "16:30",
-      "location": "Belfast",
-      "route": "Beacon Chuch Hall,North Road,Kikliston Park,Holland Drive,Enid Parade,Enid Drive,Holland Drive,Upper Newtownards Road,Earlswood Road,Kincora Acenuve,Eastleigh Drive,Upper Newtownards Road,Sandown Road,Sinclair Street",
+      "startTime": "14:30",
+      "endTime": "15:45",
+      "location": "Dundonald",
+      "route": "Dundonald Orange Hall Comber Road,Limetree Nursing Home Comber Road,Comber Road,Grand Prix Park,Moatview Park,Eastlink Road,Comber Road,Orange Hall",
       "returnRoute": "",
       "contentious": false,
-      "link": "https://www.paradescommission.org/viewparade.aspx?id=96631",
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96929",
       "coordinates": {
-        "latitude": 54.596391,
-        "longitude": -5.9301829,
-        "label": "Belfast"
+        "latitude": 54.5947412,
+        "longitude": -5.8105342,
+        "label": "Dundonald"
+      }
+    },
+    {
+      "id": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "title": "kilroot true blues",
+      "date": "2027-01-09",
+      "startTime": "14:30",
+      "endTime": "14:00",
+      "location": "Carrickfergus",
+      "route": "Kilroot Orange Hall,Larne Road,Trailcock Road,Edenvale Avenue,Dromore Road,Copeland Road,Larne Road,Kilroot Orange Hall",
+      "returnRoute": "",
+      "contentious": false,
+      "link": "https://www.paradescommission.org/viewparade.aspx?id=96877",
+      "coordinates": {
+        "latitude": 54.7136165,
+        "longitude": -5.8073112,
+        "label": "Carrickfergus"
       }
     },
     {
